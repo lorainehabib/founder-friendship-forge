@@ -64,16 +64,15 @@ const Index = () => {
         <div className="mx-auto max-w-7xl px-6 md:px-10 pt-12 md:pt-24 pb-20 md:pb-32">
           <div className="grid gap-12 md:gap-16 lg:grid-cols-12 items-center">
             <div className="lg:col-span-7 animate-fade-up">
-              <h1 className="font-serif text-4xl min-[360px]:text-5xl sm:text-6xl md:text-7xl lg:text-6xl xl:text-[4.8rem] leading-[1.05] text-balance text-foreground">
-                Ce ne sont pas <span className="italic text-accent">les grandes disputes</span> qui cassent une association.
+              <h1 className="font-serif text-5xl sm:text-6xl md:text-7xl lg:text-6xl xl:text-[4.8rem] leading-[1.05] text-balance text-foreground">
+                Une bonne association ne se trouve pas. <span className="italic text-accent">Elle se construit.</span>
               </h1>
               <div className="mt-10 space-y-5 max-w-xl text-xl md:text-2xl text-foreground/80 leading-relaxed text-pretty">
                 <p className="text-foreground">
-                  Ce sont les petits inconforts qu’on garde pour soi.
+                  Au quotidien, dans ce que vous faites des petits inconforts entre vous.
                 </p>
                 <p className="text-foreground/80 text-lg md:text-xl">
-                  J’aide les associés à les régler, pour que leur association
-                  tienne, et avance.
+                  J’accompagne les associés pour qu’un inconfort ne devienne pas un conflit.
                 </p>
               </div>
             </div>
