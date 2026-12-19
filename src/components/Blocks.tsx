@@ -1,3 +1,4 @@
+import { ChevronDown } from "lucide-react";
 import { ReactNode } from "react";
 import { Link } from "react-router-dom";
 import { CALENDLY_URL } from "@/lib/site";
@@ -142,10 +143,16 @@ export type Qa = { q: string; a: string };
 export const Faq = ({ items }: { items: Qa[] }) => (
   <div className="divide-y divide-border border-y border-border">
     {items.map((item) => (
-      <div key={item.q} className="grid gap-3 py-7 md:grid-cols-[minmax(0,340px)_minmax(0,1fr)] md:gap-12">
-        <H3 className="md:text-xl">{fr(item.q)}</H3>
-        <p className="text-[17px] leading-relaxed text-foreground">{fr(item.a)}</p>
-      </div>
+      <details key={item.q} className="group">
+        <summary className="flex cursor-pointer list-none items-start justify-between gap-6 py-6 [&::-webkit-details-marker]:hidden">
+          <H3 className="md:text-xl">{fr(item.q)}</H3>
+          <ChevronDown
+            aria-hidden="true"
+            className="mt-1 h-5 w-5 shrink-0 text-accent transition-transform duration-300 group-open:rotate-180"
+          />
+        </summary>
+        <p className="max-w-3xl pb-7 text-[17px] leading-relaxed text-foreground">{fr(item.a)}</p>
+      </details>
     ))}
   </div>
 );
