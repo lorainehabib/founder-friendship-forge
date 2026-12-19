@@ -97,7 +97,7 @@ const Index = () => (
       </div>
     </Band>
 
-    <Band>
+    <Band tone="light">
       <H2>+ 100 dirigeants accompagnés</H2>
       <div className="mt-10 grid gap-10 md:grid-cols-3">
         <Testimonial t={testimonials.marie} />

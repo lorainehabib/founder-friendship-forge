@@ -12,22 +12,22 @@
 @layer base {
   :root {
     /* Charte décembre 2026 : encre, fond crème clair, terracotta réservée aux boutons */
-    --background: 43 30% 95%;          /* #F7F5F0 */
+    --background: 42 31% 94%;          /* #F4F1EA */
     --foreground: 225 12% 10%;         /* #16181D encre */
 
-    --card: 43 30% 95%;
+    --card: 42 31% 94%;
     --card-foreground: 225 12% 10%;
 
-    --popover: 43 30% 95%;
+    --popover: 42 31% 94%;
     --popover-foreground: 225 12% 10%;
 
     --primary: 225 12% 10%;
     --primary-foreground: 43 30% 95%;
 
-    --secondary: 40 25% 91%;           /* #EFEBE3 bandeau clair */
+    --secondary: 39 30% 89%;           /* #ECE6DB bandeau beige */
     --secondary-foreground: 225 12% 10%;
 
-    --muted: 40 25% 91%;
+    --muted: 39 30% 89%;
     --muted-foreground: 222 5% 38%;    /* #5C5F66 */
 
     --accent: 16 59% 45%;              /* #B5532E terracotta */
@@ -47,11 +47,11 @@
     --ink-foreground: 43 30% 95%;
     --ink-muted: 40 8% 76%;            /* #C9C6BF */
 
-    --sidebar-background: 43 30% 95%;
+    --sidebar-background: 42 31% 94%;
     --sidebar-foreground: 225 12% 10%;
     --sidebar-primary: 225 12% 10%;
     --sidebar-primary-foreground: 43 30% 95%;
-    --sidebar-accent: 40 25% 91%;
+    --sidebar-accent: 39 30% 89%;
     --sidebar-accent-foreground: 225 12% 10%;
     --sidebar-border: 40 16% 84%;
     --sidebar-ring: 16 59% 45%;
