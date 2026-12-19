@@ -18,7 +18,7 @@ export const homeSeo: SeoRoute = {
   path: "/",
   title: "Coach de fondateurs et de dirigeants à Paris · Loraine Habib",
   description:
-    "Ce qu'on fait pour régler un problème est souvent ce qui l'entretient. Ex-Chief of Staff de BlaBlaCar, j'accompagne les fondateurs et dirigeants, seuls, avec leur associé ou en équipe. Paris et visio.",
+    "Ce qu'on fait pour régler un problème finit par l'entretenir. Ex-Chief of Staff de BlaBlaCar, j'accompagne les fondateurs et dirigeants, seuls, avec leur associé ou en équipe. Paris et visio.",
   changefreq: "weekly",
   priority: "1.0",
 };

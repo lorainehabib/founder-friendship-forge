@@ -31,8 +31,8 @@ const Index = () => (
     <section>
       <Container className="grid items-center gap-12 py-14 md:py-20 lg:grid-cols-[minmax(0,1fr)_400px] lg:gap-16">
         <div className="flex flex-col gap-7">
-          <H1>{fr("Ce qu'on fait pour régler un problème est souvent ce qui l'entretient.")}</H1>
-          <Lede>J'aide les fondateurs et les dirigeants à le repérer, et à faire autrement. En individuel, avec leur associé ou en équipe.</Lede>
+          <H1>{fr("Ce qu'on fait pour régler un problème finit par l'entretenir.")}</H1>
+          <Lede>J'accompagne les fondateurs et les dirigeants pour en sortir. En individuel, avec leur associé ou en équipe.</Lede>
           <div>
             <ReserveLink variant="ink" label="Réserver un échange de 40 minutes" />
           </div>
