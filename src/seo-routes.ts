@@ -18,7 +18,7 @@ export const homeSeo: SeoRoute = {
   path: "/",
   title: "Coach de fondateurs et de dirigeants à Paris · Loraine Habib",
   description:
-    "Vous ne changerez pas les autres. Mais quand vous faites autrement, ils font autrement aussi. Ex-Chief of Staff de BlaBlaCar, j'accompagne les fondateurs et dirigeants, seuls, avec leur associé ou en équipe. Paris et visio.",
+    "Vous ne changerez pas les autres. Mais quand vous faites autrement, ils font autrement aussi. Ex-Chief of Staff de BlaBlaCar, j'accompagne les fondateurs et dirigeants, en individuel, avec leur associé ou en équipe. Paris et visio.",
   changefreq: "weekly",
   priority: "1.0",
 };

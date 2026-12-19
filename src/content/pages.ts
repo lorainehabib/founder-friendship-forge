@@ -123,7 +123,7 @@ export const approche = {
 
 export const offres = {
   intro:
-    "Que vous veniez seul, avec votre associé ou à plusieurs, on part du même point : le problème qui vous amène. La méthode ne change pas : explorer, faire bouger, consolider. Seul le format s'adapte.",
+    "Que vous veniez seul, avec votre associé ou à plusieurs, on part du même point : le problème qui vous amène. La méthode ne change pas : explorer, faire bouger, consolider. Il n'y a que le format qui change.",
   items: [
     {
       label: "Seul",
@@ -298,14 +298,9 @@ export const seminaire = {
       ],
     },
   ] as Step[],
-  pratique: "Deux jours en présentiel, puis une séance de deux heures un mois plus tard. La préparation est comprise.",
+  pratique: "Deux jours en présentiel, puis une séance de deux heures un mois plus tard. La préparation est comprise. Le séminaire a lieu hors de vos bureaux, dans un lieu que vous choisissez, dont la location est à votre charge.",
   price: "À partir de 12 000 € HT pour trois associés. Au-delà, ou pour une équipe de direction, sur devis.",
-  faq: [
-    {
-      q: "Où a lieu le séminaire ?",
-      a: "Hors de vos bureaux, dans un lieu que vous choisissez. La location est à votre charge.",
-    },
-  ] as Qa[],
+  faq: [] as Qa[],
 };
 
 /* ---------- À propos ---------- */

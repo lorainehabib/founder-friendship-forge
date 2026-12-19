@@ -2,10 +2,10 @@ import { Link } from "react-router-dom";
 import SiteLayout from "@/components/SiteLayout";
 import Seo from "@/components/Seo";
 import Picture from "@/components/Picture";
-import { Band, Container, CtaBand, Faq, H1, H2, Prose, Situations, Steps, TextLink, fr } from "@/components/Blocks";
+import { Band, Container, CtaBand, Faq, H1, H2, Prose, Steps, TextLink, fr } from "@/components/Blocks";
 import portraitJpg from "@/assets/loraine-portrait-2.jpg";
 import portraitWebp from "@/assets/loraine-portrait-2.webp";
-import { approche, cta, situations } from "@/content/pages";
+import { approche, cta } from "@/content/pages";
 import { approcheSeo } from "@/seo-routes";
 import { newsletterName } from "@/content/blog";
 
@@ -16,9 +16,6 @@ const Approche = () => (
     <section>
       <Container className="py-14 md:py-20">
         <H1 className="max-w-[900px]">{fr(approche.title)}</H1>
-        <div className="mt-10">
-          <Situations items={situations} />
-        </div>
       </Container>
     </section>
 

@@ -81,11 +81,15 @@ const OfferDetail = ({
     </Band>
 
     <Band className="border-t-0">
-      <H2>Questions fréquentes</H2>
-      <div className="mt-10">
-        <Faq items={faq} />
-      </div>
-      <div className="mt-10 flex flex-wrap gap-x-10 gap-y-4">
+      {faq.length > 0 && (
+        <>
+          <H2>Questions fréquentes</H2>
+          <div className="mt-10">
+            <Faq items={faq} />
+          </div>
+        </>
+      )}
+      <div className={faq.length > 0 ? "mt-10 flex flex-wrap gap-x-10 gap-y-4" : "flex flex-wrap gap-x-10 gap-y-4"}>
         <TextLink to="/approche/">Comprendre mon approche</TextLink>
         <TextLink to="/a-propos/">Qui je suis</TextLink>
       </div>
