@@ -166,10 +166,10 @@ const CestLuiLeProbleme = () => {
             </p>
             <ReserveButton className="mt-8" />
             <Link
-              to="/offres/reset/"
+              to="/offres/associes/"
               className="group mt-8 flex w-fit items-center gap-3 border-b border-accent/40 pb-1 text-sm tracking-wide text-accent transition-all hover:border-accent"
             >
-              Le travail que je décris ici, c'est Reset
+              Le travail que je décris ici, c'est l'accompagnement d'associés
               <span className="transition-transform duration-300 group-hover:translate-x-1">
                 →
               </span>

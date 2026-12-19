@@ -170,8 +170,8 @@ const ConflitAssocieQueFaire = () => {
                 «{"\u00a0"}C'est lui le problème{"\u00a0"}»
               </Link>.
             </p>
-            <Link to="/offres/reset/" className={offerLinkClass}>
-              Le travail que je décris ici, c'est Reset
+            <Link to="/offres/associes/" className={offerLinkClass}>
+              Le travail que je décris ici, c'est l'accompagnement d'associés
               <span className="transition-transform duration-300 group-hover:translate-x-1">→</span>
             </Link>
 
@@ -179,8 +179,8 @@ const ConflitAssocieQueFaire = () => {
             {sansAssocie.map((paragraph) => (
               <p key={paragraph}>{paragraph}</p>
             ))}
-            <Link to="/offres/solo/" className={offerLinkClass}>
-              Quand vous venez seul, c'est Solo
+            <Link to="/offres/individuel/" className={offerLinkClass}>
+              Quand vous venez seul, c'est l'accompagnement individuel
               <span className="transition-transform duration-300 group-hover:translate-x-1">→</span>
             </Link>
 
@@ -206,10 +206,6 @@ const ConflitAssocieQueFaire = () => {
               40{"\u00a0"}minutes, gratuit et confidentiel.
             </p>
             <ReserveButton className="mt-8" />
-            <Link to="/faire-le-point/" className={`${offerLinkClass} mt-8`}>
-              Pas encore prêt à en parler{"\u00a0"}? Faites le point sur votre association
-              <span className="transition-transform duration-300 group-hover:translate-x-1">→</span>
-            </Link>
           </div>
         </section>
       </article>

@@ -43,9 +43,9 @@ const buildBaseSchemas = (canonicalUrl: string) => {
       "@type": "Person",
       "@id": personId,
       name: "Loraine Habib",
-      jobTitle: "Coach de dirigeants et d'associés",
+      jobTitle: "Coach de fondateurs et de dirigeants",
       description:
-        "Coach spécialisée dans la relation entre associés de startups. Ancienne Chief of Staff du CEO de BlaBlaCar et membre de son comité exécutif.",
+        "Coach de fondateurs et de dirigeants, spécialisée dans la relation entre associés. Ancienne Chief of Staff du CEO de BlaBlaCar et membre de son comité exécutif. Approche systémique et stratégique.",
       image: `${SITE_URL}/loraine-habib.jpg`,
       url: SITE_URL,
       address: {
@@ -75,7 +75,7 @@ const buildBaseSchemas = (canonicalUrl: string) => {
       name: "Loraine Habib - Coaching de fondateurs",
       url: SITE_URL,
       description:
-        "Accompagnement des cofondateurs pour prevenir ou resoudre les tensions relationnelles et decisionnelles.",
+        "Accompagnement des fondateurs et des dirigeants, seuls, avec leur associé ou en équipe : voir ce qui bloque vraiment, et le faire bouger.",
       areaServed: ["Paris", "France"],
       serviceType: [
         "Coaching de fondateurs",

@@ -34,8 +34,8 @@ const SiteHeader = () => {
       className={cn(
         "fixed inset-x-0 top-0 z-50 transition-all duration-500",
         scrolled
-          ? "bg-background/85 backdrop-blur-md border-b border-border/60"
-          : "bg-transparent"
+          ? "bg-background/90 backdrop-blur-md border-b border-border"
+          : "bg-background border-b border-border"
       )}
     >
       <div className="mx-auto flex max-w-7xl items-center justify-between gap-6 px-6 py-5 md:px-10 md:py-6">
@@ -43,7 +43,7 @@ const SiteHeader = () => {
           to="/"
           className="shrink-0 min-w-0 flex flex-col gap-1 text-foreground hover:text-accent transition-colors"
         >
-          <span className="font-serif text-xl md:text-2xl tracking-tight leading-none whitespace-nowrap">
+          <span className="font-serif font-medium text-xl md:text-[22px] leading-none whitespace-nowrap">
             Loraine Habib
           </span>
           <span className="text-xs text-muted-foreground leading-snug">
@@ -61,7 +61,7 @@ const SiteHeader = () => {
                 cn(
                   "whitespace-nowrap text-sm tracking-wide transition-colors relative py-1",
                   isActive
-                    ? "text-accent"
+                    ? "text-foreground font-semibold"
                     : "text-foreground/80 hover:text-foreground"
                 )
               }
@@ -69,12 +69,6 @@ const SiteHeader = () => {
               {({ isActive }) => (
                 <span className="relative">
                   {l.label}
-                  <span
-                    className={cn(
-                      "absolute -bottom-1 left-0 h-px bg-accent transition-all duration-500",
-                      isActive ? "w-full" : "w-0"
-                    )}
-                  />
                 </span>
               )}
             </NavLink>
@@ -83,10 +77,9 @@ const SiteHeader = () => {
             href={CALENDLY_URL}
             target="_blank"
             rel="noreferrer"
-            className="group inline-flex shrink-0 items-center gap-2 whitespace-nowrap bg-accent text-accent-foreground px-5 py-2.5 text-sm tracking-wide hover:bg-foreground transition-colors duration-300"
+            className="inline-flex shrink-0 items-center whitespace-nowrap rounded-sm bg-accent text-accent-foreground px-5 py-3 text-sm font-medium hover:bg-foreground transition-colors duration-300"
           >
-            Prendre rendez-vous
-            <span className="transition-transform duration-300 group-hover:translate-x-0.5">→</span>
+            Réserver un échange
           </a>
         </nav>
 
@@ -115,7 +108,7 @@ const SiteHeader = () => {
               className={({ isActive }) =>
                 cn(
                   "font-serif text-2xl",
-                  isActive ? "text-accent" : "text-foreground"
+                  isActive ? "text-foreground font-medium" : "text-foreground/80"
                 )
               }
             >
@@ -126,9 +119,9 @@ const SiteHeader = () => {
             href={CALENDLY_URL}
             target="_blank"
             rel="noreferrer"
-            className="mt-2 inline-flex items-center justify-center bg-accent text-accent-foreground px-5 py-3 text-sm tracking-wide"
+            className="mt-2 inline-flex items-center justify-center rounded-sm bg-accent text-accent-foreground px-5 py-3 text-sm font-medium"
           >
-            Prendre rendez-vous →
+            Réserver un échange
           </a>
         </nav>
       </div>

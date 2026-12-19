@@ -9,11 +9,10 @@ import Index from "./pages/Index.tsx";
 import NotFound from "./pages/NotFound.tsx";
 import Approche from "./pages/Approche.tsx";
 import Offres from "./pages/Offres.tsx";
-import Socle from "./pages/offres/Socle.tsx";
-import Reset from "./pages/offres/Reset.tsx";
-import Solo from "./pages/offres/Solo.tsx";
+import Individuel from "./pages/offres/Individuel.tsx";
+import Associes from "./pages/offres/Associes.tsx";
+import Seminaire from "./pages/offres/Seminaire.tsx";
 import APropos from "./pages/APropos.tsx";
-import FaireLePoint from "./pages/FaireLePoint.tsx";
 import MentionsLegales from "./pages/MentionsLegales.tsx";
 import Blog from "./pages/Blog.tsx";
 import LaConversationQuonEvite from "./pages/blog/LaConversationQuonEvite.tsx";
@@ -39,14 +38,17 @@ export const AppRoutes = () => (
       <Route path="/" element={<Index />} />
       <Route path="/approche" element={<Approche />} />
       <Route path="/offres" element={<Offres />} />
-      <Route path="/offres/socle" element={<Socle />} />
-      <Route path="/offres/reset" element={<Reset />} />
-      <Route path="/offres/solo" element={<Solo />} />
+      <Route path="/offres/individuel" element={<Individuel />} />
+      <Route path="/offres/associes" element={<Associes />} />
+      <Route path="/offres/seminaire" element={<Seminaire />} />
+      <Route path="/offres/solo" element={<Navigate to="/offres/individuel/" replace />} />
+      <Route path="/offres/socle" element={<Navigate to="/offres/associes/" replace />} />
+      <Route path="/offres/reset" element={<Navigate to="/offres/associes/" replace />} />
       <Route path="/situations" element={<Navigate to="/blog/" replace />} />
       <Route path="/a-propos" element={<APropos />} />
-      <Route path="/faire-le-point" element={<FaireLePoint />} />
-      <Route path="/le-point" element={<FaireLePoint />} />
-      <Route path="/echelle" element={<Navigate to="/faire-le-point/" replace />} />
+      <Route path="/faire-le-point" element={<Navigate to="/" replace />} />
+      <Route path="/le-point" element={<Navigate to="/" replace />} />
+      <Route path="/echelle" element={<Navigate to="/" replace />} />
       <Route path="/qui-je-suis" element={<Navigate to="/a-propos/" replace />} />
       <Route path="/mentions-legales" element={<MentionsLegales />} />
       <Route path="/blog" element={<Blog />} />

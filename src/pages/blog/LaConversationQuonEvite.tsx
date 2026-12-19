@@ -300,10 +300,10 @@ const LaConversationQuonEvite = () => {
             </p>
             <ReserveButton className="mt-8" />
             <Link
-              to="/offres/socle/"
+              to="/offres/associes/"
               className="group mt-8 flex w-fit items-center gap-3 border-b border-accent/40 pb-1 text-sm tracking-wide text-accent transition-all hover:border-accent"
             >
-              Le travail que je décris ici avec Alex et Stan, c'est Socle
+              Le travail que je décris ici avec Alex et Stan, c'est l'accompagnement d'associés
               <span className="transition-transform duration-300 group-hover:translate-x-1">
                 →
               </span>

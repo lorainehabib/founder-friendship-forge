@@ -6,7 +6,7 @@ process.env.NODE_ENV = "production";
 
 const siteUrl = "https://lorainehabib.com";
 const serverEntry = pathToFileURL(resolve(process.cwd(), "dist/server/entry-server.js")).href;
-const { render, prerenderRoutes: routes } = await import(serverEntry);
+const { render, prerenderRoutes: routes, redirects } = await import(serverEntry);
 
 const distDir = resolve(process.cwd(), "dist");
 const indexFile = resolve(distDir, "index.html");
@@ -88,25 +88,26 @@ ${sitemapBody}
 
 await writeFile(resolve(distDir, "sitemap.xml"), sitemap, "utf8");
 
-const situationsDir = resolve(distDir, "situations");
-await mkdir(situationsDir, { recursive: true });
-await writeFile(
-  resolve(situationsDir, "index.html"),
-  `<!doctype html>
+const redirectPage = (to) => `<!doctype html>
 <html lang="fr">
   <head>
     <meta charset="utf-8" />
-    <title>L'angle mort · Loraine Habib</title>
-    <link rel="canonical" href="${siteUrl}/blog/" />
-    <meta http-equiv="refresh" content="0; url=/blog/" />
-    <script>location.replace("/blog/");</script>
+    <title>Loraine Habib</title>
+    <link rel="canonical" href="${siteUrl}${to}" />
+    <meta name="robots" content="noindex" />
+    <meta http-equiv="refresh" content="0; url=${to}" />
+    <script>location.replace("${to}");</script>
   </head>
   <body>
-    <p><a href="/blog/">L'angle mort</a></p>
+    <p><a href="${to}">${siteUrl}${to}</a></p>
   </body>
 </html>
-`,
-  "utf8",
-);
+`;
+
+for (const { from, to } of redirects) {
+  const dir = resolve(distDir, from.slice(1));
+  await mkdir(dir, { recursive: true });
+  await writeFile(resolve(dir, "index.html"), redirectPage(to), "utf8");
+}
 
 await rm(resolve(distDir, "server"), { recursive: true, force: true });
