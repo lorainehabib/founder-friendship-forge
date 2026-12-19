@@ -1,271 +1,113 @@
-import { Link } from "react-router-dom";
 import SiteLayout from "@/components/SiteLayout";
-import CtaBlock from "@/components/CtaBlock";
 import Seo from "@/components/Seo";
 import Picture from "@/components/Picture";
-import EchelleDiagram from "@/components/EchelleDiagram";
-import FreebieCapture from "@/components/FreebieCapture";
-import portraitJpg from "@/assets/loraine-portrait-2.jpg";
-import portraitWebp from "@/assets/loraine-portrait-2.webp";
+import {
+  Band,
+  Container,
+  CtaBand,
+  H1,
+  H2,
+  Label,
+  Lede,
+  Prose,
+  ReserveLink,
+  Situations,
+  Testimonial,
+  TextLink,
+  fr,
+} from "@/components/Blocks";
+import heroJpg from "@/assets/loraine-portrait-3.jpg";
+import heroWebp from "@/assets/loraine-portrait-3.webp";
+import tableJpg from "@/assets/loraine-table.jpg";
+import tableWebp from "@/assets/loraine-table.webp";
+import { cta, difference, formats, quiJeSuis, situations, testimonials } from "@/content/pages";
 import { homeSeo } from "@/seo-routes";
 
-const recognitionItems = [
-  "Vous mettez trois réunions à trancher ce qui se décidait en cinq minutes.",
-  "Il y a des sujets que vous avez arrêté d'aborder.",
-  "Quel que soit le sujet, vous finissez toujours par buter sur le même désaccord.",
-  "Vous préparez ce que vous allez dire avant d'en parler à votre associé.",
-  "Vous avez l'impression de porter plus que votre part.",
-  "Vous parlez de votre associé à d'autres, plutôt qu'à lui.",
-];
+const Index = () => (
+  <SiteLayout>
+    <Seo title={homeSeo.title} description={homeSeo.description} path="/" />
 
-const portes = [
-  {
-    title: "Socle.",
-    subtitle: "Tout va bien, à quelques détails près.",
-    to: "/offres/socle/",
-  },
-  {
-    title: "Reset.",
-    subtitle: "C'est déjà tendu.",
-    to: "/offres/reset/",
-  },
-  {
-    title: "Solo.",
-    subtitle: "Vous venez seul.",
-    to: "/offres/solo/",
-  },
-];
-
-const testimonials = [
-  {
-    quote:
-      "Je traversais une période particulièrement stressante. Je suis repartie avec des options claires. Et surtout, c'étaient les miennes.",
-    attribution: "Marie Loubière · Cofondatrice, Gynea",
-  },
-  {
-    quote:
-      "J'étais dans le flou. Loraine a mis des mots précis sur ce que je n'arrivais pas à formuler. À partir de là, j'ai pu structurer une vision claire de mon organisation.",
-    attribution: "Matieu Pons · Cofondateur, Datack",
-  },
-  {
-    quote:
-      "Loraine m'a aidé à regarder en face ce que j'évitais, et à trancher. Ce qui traînait depuis des mois s'est débloqué en quelques semaines.",
-    attribution: "CEO · Fintech · +40 collaborateurs",
-  },
-];
-
-const Index = () => {
-  return (
-    <SiteLayout>
-      <Seo title={homeSeo.title} description={homeSeo.description} path="/" />
-
-      {/* HERO */}
-      <section className="relative">
-        <div className="mx-auto max-w-7xl px-6 md:px-10 pt-12 md:pt-24 pb-20 md:pb-32">
-          <div className="grid gap-12 md:gap-16 lg:grid-cols-12 items-center">
-            <div className="lg:col-span-7 animate-fade-up">
-              <h1 className="font-serif text-5xl sm:text-6xl md:text-7xl lg:text-6xl xl:text-[4.8rem] leading-[1.05] text-balance text-foreground">
-                Une bonne association ne se trouve pas. <span className="italic text-accent">Elle se construit.</span>
-              </h1>
-              <div className="mt-10 space-y-5 max-w-xl text-xl md:text-2xl text-foreground/80 leading-relaxed text-pretty">
-                <p className="text-foreground">
-                  Au quotidien, dans ce que vous faites des petits inconforts entre vous.
-                </p>
-                <p className="text-foreground/80 text-lg md:text-xl">
-                  J’accompagne les associés pour qu’un inconfort ne devienne pas un conflit.
-                </p>
-              </div>
-            </div>
-
-            <div className="lg:col-span-5 animate-fade-in">
-              <div className="relative">
-                <Picture
-                  webp={portraitWebp}
-                  jpg={portraitJpg}
-                  alt="Portrait de Loraine Habib"
-                  className="relative w-full aspect-[4/5] object-cover grayscale-[15%]"
-                  loading="eager"
-                />
-              </div>
-            </div>
+    {/* Haut de page */}
+    <section>
+      <Container className="grid items-center gap-12 py-14 md:py-20 lg:grid-cols-[minmax(0,1fr)_400px] lg:gap-16">
+        <div className="flex flex-col gap-7">
+          <H1>{fr("Vous ne changerez pas les autres. Mais quand vous faites autrement, ils font autrement aussi.")}</H1>
+          <Lede>J'accompagne les fondateurs et les dirigeants. En individuel, avec leur associé ou en équipe.</Lede>
+          <div>
+            <ReserveLink variant="ink" label="Réserver un échange de 40 minutes" />
           </div>
         </div>
-      </section>
+        <Picture
+          webp={heroWebp}
+          jpg={heroJpg}
+          alt="Portrait de Loraine Habib"
+          className="w-full aspect-[4/5] object-cover object-[60%_center]"
+          loading="eager"
+          fetchPriority="high"
+        />
+      </Container>
+    </section>
 
-      {/* RECOGNITION */}
-      <section className="border-t border-border/60 bg-secondary/40">
-        <div className="mx-auto max-w-3xl px-6 md:px-10 py-24 md:py-32">
-          <h2 className="font-serif text-3xl md:text-5xl leading-[1.1] text-balance text-foreground mb-12 md:mb-14">
-            Ces situations vous parlent&nbsp;?
-          </h2>
-          <ul className="space-y-5">
-            {recognitionItems.map((item, i) => (
-              <li
-                key={i}
-                className="flex items-start gap-5 text-base md:text-lg text-foreground/85 leading-relaxed"
-              >
-                <span
-                  aria-hidden
-                  className="mt-2.5 h-1.5 w-1.5 shrink-0 rounded-full bg-accent"
-                />
-                <p>{item}</p>
-              </li>
-            ))}
-          </ul>
-          <p className="mt-12 md:mt-14 border-l-2 border-accent/50 pl-6 text-base md:text-lg text-foreground/80 italic leading-relaxed">
-            Pas de tension jusqu'à présent&nbsp;? Beaucoup de fondateurs me
-            contactent justement pour que ça reste le cas.
-          </p>
-        </div>
-      </section>
+    <Band>
+      <H2>Quand on vient me voir</H2>
+      <div className="mt-8">
+        <Situations items={situations} />
+      </div>
+    </Band>
 
-      {/* TROIS PORTES */}
-      <section className="border-t border-border/60 bg-background">
-        <div className="mx-auto max-w-6xl px-6 md:px-10 py-24 md:py-32">
-          <p className="text-xs uppercase tracking-[0.3em] text-accent mb-6">
-            Selon là où vous en êtes
-          </p>
-          <h2 className="font-serif text-3xl md:text-5xl leading-[1.1] text-balance text-foreground mb-14 md:mb-16 max-w-3xl">
-            Travailler ensemble.
-          </h2>
-          <div className="divide-y divide-border/70 border-y border-border/70">
-            {portes.map((p) => (
-              <Link
-                key={p.to}
-                to={p.to}
-                className="group grid gap-4 md:grid-cols-12 md:gap-8 py-8 md:py-10 items-baseline hover:bg-secondary/30 transition-colors -mx-2 px-2 md:mx-0 md:px-0"
-              >
-                <h3 className="md:col-span-5 font-serif text-2xl md:text-3xl leading-[1.15] text-foreground group-hover:text-accent transition-colors text-balance">
-                  {p.title}
-                </h3>
-                <p className="md:col-span-6 text-base md:text-lg text-foreground/80 leading-relaxed">
-                  {p.subtitle}
-                </p>
-                <span
-                  aria-hidden
-                  className="md:col-span-1 md:text-right text-accent text-2xl leading-none transition-transform duration-300 group-hover:translate-x-1"
-                >
-                  →
-                </span>
-              </Link>
-            ))}
+    <Band>
+      <H2>Trois façons de travailler</H2>
+      <div className="mt-10 grid border-t border-foreground md:grid-cols-3">
+        {formats.map((f, i) => (
+          <div
+            key={f.to}
+            className={`flex flex-col gap-3 py-7 md:px-7 ${i === 0 ? "md:pl-0" : "border-t border-border md:border-t-0 md:border-l"} ${i === 2 ? "md:pr-0" : ""}`}
+          >
+            <Label>{f.label}</Label>
+            <p className="text-[17px] leading-relaxed">{fr(f.text)}</p>
+            <TextLink to={f.to}>{f.link}</TextLink>
           </div>
-        </div>
-      </section>
+        ))}
+      </div>
+    </Band>
 
-      {/* ECHELLE + APPROCHE */}
-      <section className="border-t border-border/60 bg-secondary/30">
-        <div className="mx-auto max-w-6xl px-6 md:px-10 py-24 md:py-32">
-          <div className="max-w-3xl space-y-6 text-lg text-foreground/85 leading-relaxed">
-            <p className="text-xs uppercase tracking-[0.3em] text-accent mb-2">
-              Mon approche
-            </p>
-            <p className="font-serif text-2xl md:text-3xl leading-[1.25] text-foreground">
-              <span className="text-accent">65 %</span> des échecs de start-ups
-              tiennent à des raisons humaines au sein de l'équipe dirigeante,
-              contre 35 % au produit ou au marché.
-            </p>
-            <p className="text-sm text-muted-foreground">
-              Enquête auprès d'investisseurs en capital-risque, citée par Noam
-              Wasserman dans <em>The Founder's Dilemmas</em>.
-            </p>
-            <p>
-              Ces raisons humaines s’installent lentement. Ce que les associés
-              ne se disent pas finit par se voir partout&nbsp;: dans les
-              décisions qui traînent, dans un COMEX qui évite les mêmes sujets,
-              dans des équipes qui ne savent plus qui tranche.
-            </p>
-          </div>
-          <div className="mt-14 md:mt-16">
-            <EchelleDiagram />
-          </div>
-          <div className="mt-12 md:mt-14 max-w-3xl">
-            <p className="text-lg text-foreground">
-              Repérer les inconforts tôt, c'est pouvoir agir quand c'est encore
-              simple.
-            </p>
-            <div className="mt-8">
-              <Link
-                to="/approche/"
-                className="group inline-flex items-center gap-3 text-accent text-sm tracking-wide border-b border-accent/40 hover:border-accent pb-1 transition-all"
-              >
-                Comprendre mon approche
-                <span className="transition-transform duration-300 group-hover:translate-x-1">
-                  →
-                </span>
-              </Link>
-            </div>
-          </div>
+    <Band tone="light">
+      <div className="grid gap-10 lg:grid-cols-[minmax(0,320px)_minmax(0,1fr)] lg:gap-16">
+        <H2>Ce qui fait la différence</H2>
+        <div className="flex flex-col gap-6">
+          <Prose paragraphs={difference} />
+          <TextLink to="/approche/">Comprendre mon approche</TextLink>
         </div>
-      </section>
+      </div>
+    </Band>
 
-      {/* QUI JE SUIS */}
-      <section className="border-t border-border/60">
-        <div className="mx-auto max-w-4xl px-6 md:px-10 py-20 md:py-28">
-          <p className="text-xs uppercase tracking-[0.3em] text-accent mb-6">
-            Qui je suis
-          </p>
-          <p className="text-lg md:text-xl text-foreground/85 leading-relaxed max-w-3xl">
-            Ancienne Chief of Staff du CEO de BlaBlaCar, formée à la psychologie
-            des relations, je croise deux regards&nbsp;: le terrain des équipes
-            dirigeantes, et la clinique de la relation. C'est ce qui me permet
-            de voir ce que vous ne pouvez pas repérer de l'intérieur.
-          </p>
-          <div className="mt-10">
-            <Link
-              to="/a-propos/"
-              className="group inline-flex items-center gap-3 text-accent text-sm tracking-wide border-b border-accent/40 hover:border-accent pb-1 transition-all"
-            >
-              À propos
-              <span className="transition-transform duration-300 group-hover:translate-x-1">
-                →
-              </span>
-            </Link>
-          </div>
+    <Band className="border-t-0">
+      <div className="grid items-center gap-10 md:grid-cols-[320px_minmax(0,1fr)] md:gap-14">
+        <Picture
+          webp={tableWebp}
+          jpg={tableJpg}
+          alt="Portrait de Loraine Habib, debout près d’une table de travail"
+          className="w-full aspect-[4/5] object-cover object-[22%_center]"
+        />
+        <div className="flex flex-col gap-5">
+          <H2>Qui je suis</H2>
+          <Prose paragraphs={[quiJeSuis]} />
+          <TextLink to="/a-propos/">À propos</TextLink>
         </div>
-      </section>
+      </div>
+    </Band>
 
-      {/* TESTIMONIALS */}
-      <section className="border-y border-border/60 bg-secondary/40">
-        <div className="mx-auto max-w-6xl px-6 md:px-10 py-24 md:py-32">
-          <p className="text-xs uppercase tracking-[0.3em] text-accent mb-12 md:mb-16">
-            + 80 fondateurs accompagnés
-          </p>
-          <div className="grid gap-12 md:gap-16 lg:grid-cols-3">
-            {testimonials.map((t) => (
-              <figure key={t.attribution} className="flex flex-col">
-                <blockquote className="font-serif text-xl leading-[1.5] text-foreground italic">
-                  «&nbsp;{t.quote}&nbsp;»
-                </blockquote>
-                <figcaption className="mt-auto pt-6 text-sm tracking-wide text-muted-foreground">
-                  {t.attribution}
-                </figcaption>
-              </figure>
-            ))}
-          </div>
-        </div>
-      </section>
+    <Band tone="light">
+      <H2>+ 100 dirigeants accompagnés</H2>
+      <div className="mt-10 grid gap-10 md:grid-cols-3">
+        <Testimonial t={testimonials.marie} />
+        <Testimonial t={testimonials.matieu} />
+        <Testimonial t={testimonials.fintech} />
+      </div>
+    </Band>
 
-      <CtaBlock
-        heading="Une première conversation pour voir où vous en êtes, et comment avancer."
-      />
-
-      {/* FREEBIE */}
-      <section
-        id="le-point"
-        className="scroll-mt-28 border-t border-border/60 bg-secondary/40"
-      >
-        <div className="mx-auto max-w-3xl px-6 md:px-10 py-24 md:py-32">
-          <FreebieCapture
-            source="accueil"
-            description={
-              "Où en êtes-vous sur l’échelle\u00a0? En 20 minutes, faites le point sur votre association\u00a0: un questionnaire pour évaluer votre niveau d’inconfort, puis une grille d’observation pour y voir plus clair."
-            }
-          />
-        </div>
-      </section>
-    </SiteLayout>
-  );
-};
+    <CtaBand text={cta.format} />
+  </SiteLayout>
+);
 
 export default Index;

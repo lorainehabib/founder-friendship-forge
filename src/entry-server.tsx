@@ -2,7 +2,7 @@ import { renderToString } from "react-dom/server";
 import { StaticRouter } from "react-router-dom/server";
 import { AppRoutes, AppShell } from "./App";
 
-export { prerenderRoutes } from "./seo-routes";
+export { prerenderRoutes, redirects } from "./seo-routes";
 
 export const render = (url: string) =>
   renderToString(

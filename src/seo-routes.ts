@@ -16,84 +16,67 @@ export type SeoRoute = {
 
 export const homeSeo: SeoRoute = {
   path: "/",
-  title: "Coach pour associés et cofondateurs à Paris · Loraine Habib",
+  title: "Coach de fondateurs et de dirigeants à Paris · Loraine Habib",
   description:
-    "La relation entre associés, ça se travaille. Ex-Chief of Staff de BlaBlaCar, j'accompagne les cofondateurs, avant ou pendant les tensions. Paris et visio.",
+    "Vous ne changerez pas les autres. Mais quand vous faites autrement, ils font autrement aussi. Ex-Chief of Staff de BlaBlaCar, j'accompagne les fondateurs et dirigeants, seuls, avec leur associé ou en équipe. Paris et visio.",
   changefreq: "weekly",
   priority: "1.0",
 };
 
 export const approcheSeo: SeoRoute = {
   path: "/approche/",
-  title: "Conflit entre associés\u00a0: travailler la relation · Loraine Habib",
+  title: "Mon approche · Loraine Habib",
   description:
-    "Repérer les inconforts entre associés avant qu'ils ne deviennent des tensions, et sortir d'un conflit installé. Mon approche, et les questions fréquentes.",
+    "Un problème se joue entre vous et les autres, ou entre vous et vous-même. Comment je travaille\u00a0: explorer, faire bouger, consolider.",
   changefreq: "weekly",
   priority: "0.9",
 };
 
 export const offresSeo: SeoRoute = {
   path: "/offres/",
-  title: "Coaching d'associés\u00a0: Socle, Reset, Solo · Loraine Habib",
+  title: "Accompagnements et tarifs · Loraine Habib",
   description:
-    "Trois accompagnements pour les associés de startups\u00a0: prévenir les tensions, sortir d'un conflit, ou avancer seul. Qui vient, dans quel ordre.",
+    "Accompagnement individuel, accompagnement d'associés, séminaire d'associés. Une même méthode, trois formats.",
   changefreq: "weekly",
   priority: "0.9",
 };
 
-export const socleSeo: SeoRoute = {
-  path: "/offres/socle/",
-  title: "Socle\u00a0: prévenir les tensions entre associés · Loraine Habib",
-  description:
-    "Quand tout va bien, à quelques détails près. Socle sert à repérer un inconfort entre associés tant qu'il est petit.",
-  ogImage: "/og/socle.png",
+export const individuelSeo: SeoRoute = {
+  path: "/offres/individuel/",
+  title: "Accompagnement individuel de dirigeants · Loraine Habib",
+  description: "Huit séances d'1h30 sur quatre à six mois, à Paris 2e ou en visio. 4\u00a0500\u00a0€ HT.",
   changefreq: "monthly",
   priority: "0.8",
 };
 
-export const resetSeo: SeoRoute = {
-  path: "/offres/reset/",
-  title: "Reset\u00a0: sortir d'un conflit entre associés · Loraine Habib",
+export const associesSeo: SeoRoute = {
+  path: "/offres/associes/",
+  title: "Accompagnement d'associés · Loraine Habib",
   description:
-    "Quand c'est déjà tendu entre associés. Reset regarde la façon dont vous réagissez l'un à l'autre, pour sortir de la boucle.",
-  ogImage: "/og/reset.png",
+    "Quand le même désaccord revient entre associés. Huit séances de 2 heures sur quatre à six mois. 6\u00a0000\u00a0€ HT.",
   changefreq: "monthly",
   priority: "0.8",
 };
 
-export const soloSeo: SeoRoute = {
-  path: "/offres/solo/",
-  title: "Solo\u00a0: coaching individuel de dirigeant · Loraine Habib",
+export const seminaireSeo: SeoRoute = {
+  path: "/offres/seminaire/",
+  title: "Séminaire d'associés · Loraine Habib",
   description:
-    "Quand vous venez seul, pour faire bouger une situation avec un associé, un boss ou un codir. Un objectif concret, et ce qui l'empêche.",
-  ogImage: "/og/solo.png",
+    "Deux jours en présentiel pour les associés et équipes de direction, puis une séance pour consolider. À partir de 12\u00a0000\u00a0€ HT.",
   changefreq: "monthly",
   priority: "0.8",
 };
 
 export const aProposSeo: SeoRoute = {
   path: "/a-propos/",
-  title: "Loraine Habib · Coach d'associés, ex-Chief of Staff BlaBlaCar",
+  title: "À propos · Loraine Habib",
   description:
-    "Ancienne Chief of Staff du CEO de BlaBlaCar et formée à la psychologie des relations\u00a0: deux regards pour travailler la relation entre associés.",
+    "Ex-Chief of Staff du CEO de BlaBlaCar, formée à l'approche systémique et stratégique. Mon parcours et mes formations.",
   changefreq: "monthly",
   priority: "0.7",
 };
 
-export const faireLePointSeo: SeoRoute = {
-  path: "/faire-le-point/",
-  title: "Le point sur votre association · Loraine Habib",
-  description:
-    "En 20 minutes, faites le point sur votre association : un questionnaire pour évaluer votre niveau d'inconfort, puis une grille d'observation pour y voir plus clair.",
-  changefreq: "monthly",
-  priority: "0.6",
-};
 
-export const lePointSeo: SeoRoute = {
-  ...faireLePointSeo,
-  path: "/le-point/",
-  canonicalPath: "/faire-le-point/",
-};
 
 export const blogSeo: SeoRoute = {
   path: "/blog/",
@@ -147,14 +130,24 @@ const staticRoutes: SeoRoute[] = [
   homeSeo,
   approcheSeo,
   offresSeo,
-  socleSeo,
-  resetSeo,
-  soloSeo,
+  individuelSeo,
+  associesSeo,
+  seminaireSeo,
   aProposSeo,
   blogSeo,
-  faireLePointSeo,
-  lePointSeo,
   mentionsSeo,
+];
+
+/** Anciennes adresses : une page de redirection est écrite pour chacune au build. */
+export const redirects: { from: string; to: string }[] = [
+  { from: "/offres/solo/", to: "/offres/individuel/" },
+  { from: "/offres/socle/", to: "/offres/associes/" },
+  { from: "/offres/reset/", to: "/offres/associes/" },
+  { from: "/faire-le-point/", to: "/" },
+  { from: "/le-point/", to: "/" },
+  { from: "/echelle/", to: "/" },
+  { from: "/qui-je-suis/", to: "/a-propos/" },
+  { from: "/situations/", to: "/blog/" },
 ];
 
 /** Routes écrites dans dist au build. Une lettre publiée dans blog.ts y entre automatiquement. */

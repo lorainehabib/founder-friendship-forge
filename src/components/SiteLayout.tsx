@@ -5,7 +5,7 @@ import SiteFooter from "./SiteFooter";
 const SiteLayout = ({ children }: { children: ReactNode }) => (
   <div className="min-h-screen flex flex-col bg-background">
     <SiteHeader />
-    <main className="flex-1 pt-12 md:pt-16">{children}</main>
+    <main className="flex-1 pt-[76px] md:pt-[90px]">{children}</main>
     <SiteFooter />
   </div>
 );
