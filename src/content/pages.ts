@@ -58,7 +58,7 @@ export const difference = [
 ];
 
 export const quiJeSuis =
-  "Ancienne Chief of Staff du CEO de BlaBlaCar et membre de son COMEX, j'ai passé dix ans dans les équipes dirigeantes de start-ups. En parallèle, je me suis formée à la thérapie et j'ai reçu des patients pendant deux ans. En séance comme au COMEX, je voyais les mêmes blocages entre les personnes, avec les mêmes effets : on n'arrive plus à décider, à avancer, à se faire confiance. Entre associés, ces blocages pèsent plus lourd qu'ailleurs, parce que toute l'entreprise en dépend. C'est devenu le cœur de mon travail.";
+  "Ancienne Chief of Staff du CEO de BlaBlaCar et membre de son COMEX, j'ai passé dix ans dans les équipes dirigeantes de start-ups. En parallèle, je me suis formée à la thérapie, et je reçois encore des patients aujourd'hui. En séance comme au COMEX, je voyais les mêmes blocages entre les personnes, avec les mêmes effets : on n'arrive plus à décider, à avancer, à se faire confiance. Entre associés, ces blocages pèsent plus lourd qu'ailleurs, parce que toute l'entreprise en dépend. C'est devenu le cœur de mon travail.";
 
 export const cta = {
   format: "Quarante minutes, gratuites et confidentielles, pour voir où vous en êtes et quel format vous correspond.",
