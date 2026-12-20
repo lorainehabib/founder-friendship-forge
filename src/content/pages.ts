@@ -4,8 +4,8 @@
 import type { Qa, Step, Testimony } from "@/components/Blocks";
 
 export const situations = [
-  "Votre rôle a changé d'échelle, la pression monte, et vous sentez qu'il y a une marche à passer, sans savoir exactement ce qui vous manque.",
-  "Avec votre manager ou un pair, la relation est devenue difficile, et vous ne savez plus comment vous y prendre.",
+  "Votre rôle a changé d'échelle, la pression monte, et vous sentez qu'il y a une marche à passer.",
+  "Avec votre manager ou un pair, la relation est devenue tendue.",
   "On vous fait régulièrement le même feedback, ou vous vous le faites vous-même, et vous avez beau essayer, rien ne change.",
   "Une situation vous pèse depuis des mois, et vous ne savez plus très bien où vous en êtes.",
   "Avec votre associé, le même désaccord revient sans cesse.",
@@ -58,7 +58,7 @@ export const difference = [
 ];
 
 export const quiJeSuis =
-  "Ancienne Chief of Staff du CEO de BlaBlaCar et membre de son COMEX, j'ai passé dix ans dans les équipes dirigeantes de start-ups avant de me former à l'accompagnement. Je connais ces situations de l'intérieur, et j'ai le recul de quelqu'un qui n'en fait pas partie. La relation entre associés est devenue le cœur de mon travail.";
+  "Ancienne Chief of Staff du CEO de BlaBlaCar et membre de son COMEX, j'ai passé dix ans dans les équipes dirigeantes de start-ups. En parallèle, je me suis formée à la thérapie et j'ai reçu des patients pendant deux ans. En séance comme au COMEX, je voyais les mêmes blocages entre les personnes, avec les mêmes effets : on n'arrive plus à décider, à avancer, à se faire confiance. Entre associés, ces blocages pèsent plus lourd qu'ailleurs, parce que toute l'entreprise en dépend. C'est devenu le cœur de mon travail.";
 
 export const cta = {
   format: "Quarante minutes, gratuites et confidentielles, pour voir où vous en êtes et quel format vous correspond.",
@@ -158,8 +158,8 @@ export const offres = {
 export const individuel = {
   lede: "Vous venez seul, pour un problème qui vous pèse.",
   situations: [
-    "Votre rôle a changé d'échelle, la pression monte, et vous sentez qu'il y a une marche à passer, sans savoir exactement ce qui vous manque.",
-    "Avec votre associé, votre manager ou un pair, la relation est devenue difficile, et vous ne savez plus comment vous y prendre.",
+    "Votre rôle a changé d'échelle, la pression monte, et vous sentez qu'il y a une marche à passer.",
+    "Avec votre associé, votre manager ou un pair, la relation est devenue tendue.",
     "On vous fait régulièrement le même feedback, ou vous vous le faites vous-même, et vous avez beau essayer, rien ne change.",
     "Vous vous demandez depuis des mois si vous devez rester ou partir.",
   ],
