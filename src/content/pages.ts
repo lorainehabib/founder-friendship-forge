@@ -88,7 +88,7 @@ export const approche = {
       label: "Faire bouger",
       when: "Ensuite",
       text: [
-        "C'est le cœur du travail. On choisit où intervenir dans le système. En séance comme entre les séances, vous vivez autrement des situations qui vous bloquaient. Pour ça, je vous propose parfois des choses précises à essayer d'une séance à l'autre.",
+        "C'est le cœur du travail. On choisit où intervenir dans le système. En séance comme entre les séances, vous vivez autrement des situations qui vous bloquaient. Pour ça, je vous propose parfois des choses précises à essayer dans votre quotidien.",
       ],
     },
     {
