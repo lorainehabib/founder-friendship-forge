@@ -321,7 +321,7 @@ export const aPropos = {
   echelle: [
     "En cabinet, ce travail changeait une personne. Entre dirigeants, il pouvait changer la trajectoire d'une entreprise. J'ai décidé d'en faire mon métier.",
     "Aujourd'hui, je travaille avec l'approche systémique et stratégique, issue de l'école de Palo Alto. Elle regarde la personne dans son environnement plutôt que seule, et cherche ce qui entretient un problème plutôt que d'où il vient. D'où sa rapidité. Je continue de m'y former.",
-    "Je croise donc deux regards : celui de quelqu'un qui a vécu de l'intérieur la croissance d'une start-up, et celui de la systémie, qui voit comment chacun, avec de bonnes raisons, entretient ce qui bloque. C'est ce qui me permet de voir ce que vous ne pouvez pas repérer de l'intérieur.",
+    "Je croise donc deux regards : celui de quelqu'un qui a vécu de l'intérieur la croissance d'une start-up, et celui de la systémie, qui voit comment chacun, avec de bonnes raisons, entretient ce qui bloque.",
     "J'accompagne des fondateurs et des dirigeants, en individuel, avec leur associé ou en équipe. Au fil des accompagnements, la relation entre associés est devenue le cœur de mon travail.",
     "Un accompagnement avec moi a toujours une fin. Ce que j'aime dans ce métier, c'est de passer d'un avant à un après. Je ne veux pas être une béquille : le jour où vous n'avez plus besoin de moi, j'ai réussi.",
   ],
