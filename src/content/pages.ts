@@ -251,7 +251,7 @@ export const associes = {
     },
     {
       q: "Ça marche aussi à distance ?",
-      a: "Oui, en visio, aux mêmes conditions qu'en individuel : un lieu où chacun peut parler porte fermée, et dix minutes libres avant et après la séance.",
+      a: "Oui, mon cadre s'adapte au distanciel, avec quelques règles pour que la séance se déroule bien.",
     },
   ] as Qa[],
 };
