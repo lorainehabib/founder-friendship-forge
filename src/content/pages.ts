@@ -271,7 +271,7 @@ export const seminaire = {
     "À plusieurs, ce qui se joue entre vous apparaît lorsque tout le monde est dans la même pièce, assez longtemps pour que ça se rejoue devant nous.",
     "Deux jours d'affilée, loin de l'opérationnel, donnent le temps d'aller jusqu'au bout : voir ce que chacun fait et comment ça entretient la situation, puis expérimenter sur place d'autres façons de réagir.",
   ],
-  travailIntro: "On part toujours de votre situation. Mais certains sujets reviennent souvent d'un séminaire à l'autre :",
+  travailIntro: "Chaque séminaire est construit à partir de votre situation, pas d'un programme tout fait. Certains sujets reviennent néanmoins souvent d'un séminaire à l'autre :",
   travail: [
     "ce que vous voulez construire ensemble, et ce que chacun cherche pour lui",
     "qui décide, et comment trancher un désaccord",
