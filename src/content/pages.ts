@@ -280,13 +280,13 @@ export const seminaire = {
     "ce que vous gardez de vos débuts, et ce que vous laissez derrière vous",
   ],
   coachs:
-    "Dès que vous êtes trois, nous animons à deux : pendant que l'une mène le travail, l'autre observe la dynamique entre vous. Ni l'une ni l'autre ne cherche qui a raison : nous regardons ce qui marche entre vous, et ce qui ne marche pas.",
+    "À partir de trois personnes à accompagner, nous animons à deux : pendant que l'une mène le travail, l'autre observe la dynamique entre vous. Tout au long des deux jours, nous croisons nos observations et ajustons le séminaire au fur et à mesure. Deux regards voient plus qu'un seul, et le travail avance plus vite.",
   steps: [
     {
       label: "Préparer",
       when: "Avant le séminaire",
       text: [
-        "On fixe avec vous ce que vous voulez en tirer. Quand il y a un dirigeant, on prépare aussi avec lui le rôle qu'il va jouer.",
+        "On détermine avec vous ce avec quoi vous voulez repartir. Quand il y a un dirigeant, on prépare aussi avec lui le rôle qu'il va jouer.",
       ],
     },
     {
