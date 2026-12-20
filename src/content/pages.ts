@@ -123,7 +123,7 @@ export const approche = {
 
 export const offres = {
   intro:
-    "Que vous veniez seul, avec votre associé ou à plusieurs, on part du même point : le problème qui vous amène. La méthode ne change pas : explorer, faire bouger, consolider. Il n'y a que le format qui change.",
+    "Une seule méthode déclinée en trois formats selon qui est autour de la table : vous seul, vous et votre associé, ou votre équipe. Dans tous les cas, on part du même point : la situation qui vous amène.",
   items: [
     {
       label: "Seul",
