@@ -261,14 +261,14 @@ export const associes = {
 export const seminaire = {
   lede: "Vous venez à plusieurs, entre associés ou en équipe de direction.",
   situations: [
-    "Votre entreprise a beaucoup grandi, et la façon dont vous fonctionniez au début ne marche plus.",
+    "Votre entreprise a beaucoup grandi, et la façon dont vous fonctionniez ensemble avant ne marche plus aujourd'hui.",
     "Vous n'arrivez plus à décider ensemble : soit tout le monde doit être d'accord et rien n'avance, soit certains décident sans les autres.",
     "Des tensions s'installent entre vous : sur les rôles, sur ce que chacun apporte, sur ce que chacun attend des autres.",
     "Vous n'avez plus les mêmes ambitions pour la suite.",
     "Une levée, l'arrivée ou le départ d'un associé change l'équilibre entre vous.",
   ],
   pourquoi: [
-    "À plusieurs, ce qui se joue entre vous n'apparaît que si tout le monde est dans la même pièce, assez longtemps pour que ça se rejoue devant nous. En séances de deux heures, on n'en voit qu'un morceau, et il faut reprendre le fil à chaque fois.",
+    "À plusieurs, ce qui se joue entre vous apparaît lorsque tout le monde est dans la même pièce, assez longtemps pour que ça se rejoue devant nous.",
     "Deux jours d'affilée, loin de l'opérationnel, donnent le temps d'aller jusqu'au bout : comprendre ce qui coince, essayer autre chose, et décider ensemble de ce qui change.",
   ],
   travailIntro: "On part toujours de votre situation. Mais certains sujets reviennent souvent d'un séminaire à l'autre :",
