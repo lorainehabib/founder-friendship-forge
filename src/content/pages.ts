@@ -70,7 +70,7 @@ export const cta = {
 /* ---------- Approche ---------- */
 
 export const approche = {
-  title: "Vous avez un problème, et vous ne savez pas par quel bout le prendre.",
+  title: "Une situation vous bloque, et vous ne savez pas par quel bout la prendre.",
   essaye: "Vous avez sans doute déjà essayé des choses : en parler, prendre sur vous, changer de ton, de moment, de méthode. Vous avez l'impression de faire autrement, et pourtant le résultat est le même. Chaque tentative est une variante de la précédente. Plus de la même chose.",
   bouger:
     "Ce qui fait bouger une situation, ce n'est pas un bon conseil de plus. C'est de casser le cercle vicieux qui l'entretient. Quand on y parvient, tout le reste change.",
