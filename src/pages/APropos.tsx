@@ -28,6 +28,7 @@ const APropos = () => (
           <H1>À propos</H1>
           <Prose paragraphs={aPropos.intro} />
           <H2>{fr(aPropos.echelleTitre)}</H2>
+          <Prose paragraphs={aPropos.echelle} />
           <div className="-mt-5 space-y-5 text-[17px] leading-relaxed text-foreground md:text-lg">
             <p>
               {fr(aPropos.pairs.avant)}
