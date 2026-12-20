@@ -286,7 +286,7 @@ export const seminaire = {
       label: "Préparer",
       when: "Avant le séminaire",
       text: [
-        "On détermine avec vous ce avec quoi vous voulez repartir. Quand il y a un dirigeant, on prépare aussi avec lui le rôle qu'il va jouer.",
+        "On définit avec vous un objectif précis : ce qui sera différent après le séminaire. Quand il y a un dirigeant, on prépare aussi avec lui le rôle qu'il va jouer.",
       ],
     },
     {
