@@ -4,12 +4,12 @@
 import type { Qa, Step, Testimony } from "@/components/Blocks";
 
 export const situations = [
-  "Votre rôle a changé d'échelle, la pression monte, et vous sentez qu'il y a une marche à passer, sans savoir exactement ce qui vous manque.",
-  "Avec votre manager ou un pair, la relation est devenue difficile, et vous ne savez plus comment vous y prendre.",
+  "Votre rôle a changé d'échelle, la pression monte, et vous sentez qu'il y a une marche à passer.",
+  "Avec votre manager ou un pair, la relation est devenue tendue.",
   "On vous fait régulièrement le même feedback, ou vous vous le faites vous-même, et vous avez beau essayer, rien ne change.",
   "Une situation vous pèse depuis des mois, et vous ne savez plus très bien où vous en êtes.",
   "Avec votre associé, le même désaccord revient sans cesse.",
-  "Au codir, ça tourne en rond : ce sont toujours les mêmes qui parlent, et les décisions ne se prennent pas.",
+  "Au codir, ça tourne en rond : ce sont toujours les mêmes qui prennent la parole, et les décisions ne se prennent pas.",
 ];
 
 export const testimonials: Record<"marie" | "matieu" | "fintech", Testimony> = {
@@ -52,13 +52,13 @@ export const formats = [
 ];
 
 export const difference = [
-  "La plupart des accompagnements travaillent sur la personne : ses réflexes, son mental, ses points faibles. Puis vous retournez dans la même équipe, face au même associé, et les vieilles habitudes reviennent.",
+  "La plupart des accompagnements travaillent sur la personne : ses réflexes, son mental, ses points faibles. Puis vous retournez face aux mêmes interlocuteurs, dans la même équipe, et la dynamique initiale revient.",
   "Je travaille sur la personne dans son environnement : ce qu'elle fait, ce que font les autres, et la façon dont tout cela s'entretient. Y compris entre vous et vous-même, quand ce que vous vous dites entretient ce que vous voulez changer.",
   "C'est ce qui rend le changement rapide et durable. Rapide, parce qu'on agit directement là où le problème se joue. Durable, parce que quand votre façon de réagir change, ce qui se passe autour change aussi, et plus rien ne ramène l'ancien problème.",
 ];
 
 export const quiJeSuis =
-  "Ancienne Chief of Staff du CEO de BlaBlaCar et membre de son COMEX, j'ai passé dix ans dans les équipes dirigeantes de start-ups avant de me former à l'accompagnement. Je connais ces situations de l'intérieur, et j'ai le recul de quelqu'un qui n'en fait pas partie. La relation entre associés est devenue le cœur de mon travail.";
+  "Ancienne Chief of Staff du CEO de BlaBlaCar et membre de son COMEX, j'ai passé dix ans dans les équipes dirigeantes de start-ups. En parallèle, je me suis formée à la thérapie et j'ai reçu des patients pendant deux ans. En séance comme au COMEX, je voyais les mêmes blocages entre les personnes, avec les mêmes effets : on n'arrive plus à décider, à avancer, à se faire confiance. Entre associés, ces blocages pèsent plus lourd qu'ailleurs, parce que toute l'entreprise en dépend. C'est devenu le cœur de mon travail.";
 
 export const cta = {
   format: "Quarante minutes, gratuites et confidentielles, pour voir où vous en êtes et quel format vous correspond.",
@@ -70,25 +70,25 @@ export const cta = {
 /* ---------- Approche ---------- */
 
 export const approche = {
-  title: "Vous avez un problème, et vous ne savez pas par quel bout le prendre.",
-  essaye: "Vous avez sans doute déjà essayé des choses : en parler, prendre sur vous, trancher, laisser passer. Et quand ça ne marche pas, on fait ce que tout le monde fait : on insiste. On en reparle, on prend encore sur soi, on tranche plus fort. Plus de la même chose.",
+  title: "Une situation vous bloque, et vous ne savez pas par quel bout la prendre.",
+  essaye: "Vous avez sans doute déjà essayé des choses : en parler, prendre sur vous, changer de ton, de moment, de méthode. Vous avez l'impression de faire autrement, et pourtant le résultat est le même. Chaque tentative est une variante de la précédente. Plus de la même chose.",
   bouger:
-    "Ce qui fait bouger une situation, ce n'est pas d'insister, ni d'appliquer un bon conseil. C'est de faire autrement, et d'arrêter ce qui l'entretient. Quand on y parvient, tout le reste change.",
+    "Ce qui fait bouger une situation, ce n'est pas un bon conseil de plus. C'est de casser le cercle vicieux qui l'entretient. Quand on y parvient, tout le reste change.",
   systeme:
-    "Un problème se joue dans un système : entre vous et les autres (un associé, un pair, un manager, un N-1, un codir, une équipe), ou entre vous et vous-même. C'est ce système qu'on regarde de près : ce que vous faites face à la situation et, quand d'autres personnes sont concernées, ce qu'elles font aussi. Ce que chacun fait répond à ce que font les autres, et le relance en retour. C'est cette boucle qui entretient le problème, et c'est sur elle qu'on travaille. Quand votre façon de réagir change, la boucle ne peut plus tourner de la même façon, et les autres réagissent autrement à leur tour. C'est pour ça que le changement va vite, et qu'il tient.",
+    "Un problème se joue dans un système : entre vous et les autres (un associé, un pair, un manager, un N-1, un codir, une équipe), ou entre vous et vous-même. C'est ce système qu'on regarde de près : ce que vous faites face à la situation et, quand d'autres personnes sont concernées, ce qu'elles font aussi. Ce que chacun fait répond à ce que font les autres, et le relance en retour. C'est ce cercle vicieux qui entretient le problème, et c'est sur lui qu'on travaille. Quand votre façon de réagir change, le cercle ne peut plus tourner de la même façon, et les autres réagissent autrement à leur tour. C'est pour ça que le changement va vite, et qu'il tient.",
   steps: [
     {
       label: "Explorer",
       when: "Premières séances",
       text: [
-        "Au départ, on sait rarement de quoi on a vraiment besoin, et c'est normal. On commence donc par explorer la situation, jusqu'à identifier cette boucle. Cette exploration aboutit à l'objectif de l'accompagnement. C'est l'étape la plus importante : sans objectif précis, on ne peut ni travailler au bon endroit, ni savoir à la fin si on y est arrivé.",
+        "Au départ, on sait rarement de quoi on a vraiment besoin, et c'est normal. On commence donc par explorer la situation, jusqu'à identifier ce qui a besoin de changer. Cette exploration aboutit à l'objectif de l'accompagnement. C'est l'étape la plus importante : sans objectif précis, on ne peut ni travailler au bon endroit, ni savoir à la fin si on y est arrivé.",
       ],
     },
     {
       label: "Faire bouger",
       when: "Ensuite",
       text: [
-        "C'est le cœur du travail. On choisit où intervenir dans le système. En séance comme entre les séances, vous vivez autrement des situations qui vous bloquaient. Ce qui s'y passe nourrit la suite : c'est cet aller-retour qui fait bouger la situation.",
+        "C'est le cœur du travail. On choisit où intervenir dans le système. En séance comme entre les séances, vous vivez autrement des situations qui vous bloquaient. Pour ça, je vous propose parfois des choses précises à essayer dans votre quotidien.",
       ],
     },
     {
@@ -158,8 +158,8 @@ export const offres = {
 export const individuel = {
   lede: "Vous venez seul, pour un problème qui vous pèse.",
   situations: [
-    "Votre rôle a changé d'échelle, la pression monte, et vous sentez qu'il y a une marche à passer, sans savoir exactement ce qui vous manque.",
-    "Avec votre associé, votre manager ou un pair, la relation est devenue difficile, et vous ne savez plus comment vous y prendre.",
+    "Votre rôle a changé d'échelle, la pression monte, et vous sentez qu'il y a une marche à passer.",
+    "Avec votre associé, votre manager ou un pair, la relation est devenue tendue.",
     "On vous fait régulièrement le même feedback, ou vous vous le faites vous-même, et vous avez beau essayer, rien ne change.",
     "Vous vous demandez depuis des mois si vous devez rester ou partir.",
   ],
