@@ -203,7 +203,7 @@ export const individuel = {
     },
     {
       q: "Les autres personnes concernées doivent-elles venir ?",
-      a: "Pas forcément. On travaille avec ce que vous faites, et la relation change parce que votre façon de réagir change.",
+      a: "Non. L'accompagnement individuel se fait seul, du début à la fin. On travaille avec ce que vous faites, et la relation change parce que votre façon de réagir change. Si vous voulez travailler avec votre associé, c'est un autre format : l'accompagnement d'associés, où vous êtes tous les deux à chaque séance.",
     },
   ] as Qa[],
 };
