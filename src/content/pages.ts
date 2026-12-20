@@ -81,14 +81,14 @@ export const approche = {
       label: "Explorer",
       when: "Premières séances",
       text: [
-        "Au départ, on sait rarement de quoi on a vraiment besoin, et c'est normal. On commence donc par explorer la situation, jusqu'à identifier ce cercle vicieux. Cette exploration aboutit à l'objectif de l'accompagnement. C'est l'étape la plus importante : sans objectif précis, on ne peut ni travailler au bon endroit, ni savoir à la fin si on y est arrivé.",
+        "Au départ, on sait rarement de quoi on a vraiment besoin, et c'est normal. On commence donc par explorer la situation, jusqu'à identifier ce qui a besoin de changer. Cette exploration aboutit à l'objectif de l'accompagnement. C'est l'étape la plus importante : sans objectif précis, on ne peut ni travailler au bon endroit, ni savoir à la fin si on y est arrivé.",
       ],
     },
     {
       label: "Faire bouger",
       when: "Ensuite",
       text: [
-        "C'est le cœur du travail. On choisit où intervenir dans le système. En séance comme entre les séances, vous vivez autrement des situations qui vous bloquaient. Ce qui s'y passe nourrit la suite : c'est cet aller-retour qui fait bouger la situation.",
+        "C'est le cœur du travail. On choisit où intervenir dans le système. En séance comme entre les séances, vous vivez autrement des situations qui vous bloquaient. Pour ça, je vous propose parfois des choses précises à essayer d'une séance à l'autre.",
       ],
     },
     {
