@@ -151,12 +151,18 @@ export const offres = {
       to: "/offres/seminaire/",
     },
   ],
+  faq: [
+    {
+      q: "Pourquoi ce prix ?",
+      a: "La bonne question est peut-être ailleurs : combien vous coûte ce problème, et combien vaudrait sa résolution ? Une décision qui ne se prend pas, un associé qui finit par partir, une équipe qui s'use : une situation qui dure coûte bien plus cher qu'un accompagnement. La plupart du temps, c'est l'entreprise qui le prend en charge. Si vous le financez vous-même, parlons-en lors du premier échange.",
+    },
+  ] as Qa[],
 };
 
 /* ---------- Accompagnement individuel ---------- */
 
 export const individuel = {
-  lede: "Vous venez seul, pour un problème qui vous pèse.",
+  lede: "Vous venez seul, pour une situation qui vous pèse.",
   situations: [
     "Votre rôle a changé d'échelle, la pression monte, et vous sentez qu'il y a une marche à passer.",
     "Avec votre associé, votre manager ou un pair, la relation est devenue tendue.",
@@ -164,7 +170,7 @@ export const individuel = {
     "Vous vous demandez depuis des mois si vous devez rester ou partir.",
   ],
   pasSeul:
-    "Vous venez seul, mais d'autres personnes sont souvent concernées. On regarde aussi ce qu'elles font, et la façon dont vos réactions et les leurs se répondent. Ce qui change, c'est votre façon d'y répondre, et avec elle toute la relation.",
+    "Vous vous faites accompagner individuellement, mais quand d'autres personnes sont concernées par la situation qui vous amène, on regarde aussi ce qu'elles font, et la façon dont vos réactions et les leurs se répondent. Lorsque vous changez, c'est toute la dynamique qui change.",
   steps: [
     {
       label: "Explorer",
@@ -189,15 +195,15 @@ export const individuel = {
   faq: [
     {
       q: "Est-ce que mon entreprise peut financer l'accompagnement ?",
-      a: "Oui, c'est fréquent. Elle sait que l'accompagnement a lieu, pas ce qui s'y dit. Quand l'accompagnement est demandé par votre manager ou par les RH, on ajoute deux entretiens à trois : un au début pour s'accorder sur l'objectif, un à la fin pour faire le point.",
+      a: "Oui, c'est fréquent. Elle sait que l'accompagnement a lieu, pas ce qui s'y dit. Quand l'accompagnement est demandé par votre manager ou par les RH, on ajoute des entretiens tripartites en début et en fin de coaching.",
     },
     {
       q: "Ça marche aussi à distance ?",
-      a: "Oui, en visio, à quelques conditions : un lieu où vous pouvez parler porte fermée, votre propre image masquée, et dix minutes libres avant et après la séance.",
+      a: "Oui, mon cadre s'adapte au distanciel, avec quelques règles pour que la séance se déroule bien.",
     },
     {
       q: "Les autres personnes concernées doivent-elles venir ?",
-      a: "Non. On travaille avec ce que vous faites, et la relation change parce que votre façon de réagir change.",
+      a: "Pas forcément. On travaille avec ce que vous faites, et la relation change parce que votre façon de réagir change.",
     },
   ] as Qa[],
 };

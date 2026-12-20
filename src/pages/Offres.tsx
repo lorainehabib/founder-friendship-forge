@@ -1,6 +1,6 @@
 import SiteLayout from "@/components/SiteLayout";
 import Seo from "@/components/Seo";
-import { Band, Container, CtaBand, H1, H2, Label, Lede, TextLink, fr } from "@/components/Blocks";
+import { Band, Container, CtaBand, Faq, H1, H2, Label, Lede, TextLink, fr } from "@/components/Blocks";
 import { cta, offres } from "@/content/pages";
 import { offresSeo } from "@/seo-routes";
 
@@ -33,6 +33,15 @@ const Offres = () => (
         </div>
       </Band>
     ))}
+
+    <section>
+      <Container className="py-14 md:py-20">
+        <H2>Questions fréquentes</H2>
+        <div className="mt-10">
+          <Faq items={offres.faq} />
+        </div>
+      </Container>
+    </section>
 
     <CtaBand text={cta.format} />
   </SiteLayout>
