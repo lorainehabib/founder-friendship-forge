@@ -313,19 +313,26 @@ export const seminaire = {
 
 export const aPropos = {
   intro: [
-    "Pendant deux ans, j'ai mené deux vies de front. Quatre jours par semaine, j'étais Chief of Staff du CEO de BlaBlaCar et membre de son COMEX : j'ai vu l'entreprise passer de 50 à 700 personnes, et mon travail consistait à faire du comité exécutif un vrai lieu de décision.",
-    "Le cinquième jour, je recevais des patients en cabinet. Je m'étais formée à la thérapie en parallèle de mon poste.",
+    "J'ai passé huit ans chez BlaBlaCar. J'y ai ouvert des pays, mené des réorganisations, participé aux levées de fonds, et j'ai été Chief of Staff du CEO et membre du COMEX. J'ai vu l'entreprise passer de 50 à 700 personnes.",
+    "Pendant deux ans, j'ai mené deux vies de front : quatre jours par semaine au COMEX, le cinquième en cabinet, où je recevais des patients. Je m'étais formée à la thérapie en parallèle de mon poste, et j'en reçois encore aujourd'hui.",
     "En séance, un thème revenait plus que les autres : les difficultés dans les relations. J'ai appris à les dénouer, en travaillant sur la façon dont les gens interagissent. Ces mêmes difficultés, je les retrouvais au comité exécutif, avec les mêmes conséquences sur la capacité à décider, à avancer, à se faire confiance.",
   ],
   echelleTitre: "La différence tenait à l'échelle",
   echelle: [
     "En cabinet, ce travail changeait une personne. Entre dirigeants, il pouvait changer la trajectoire d'une entreprise. J'ai décidé d'en faire mon métier.",
-    "Aujourd'hui, je travaille avec l'approche systémique et stratégique, issue de l'école de Palo Alto. Elle regarde la personne dans son environnement plutôt que seule, et cherche ce qui entretient un problème plutôt que d'où il vient. D'où sa rapidité.",
-    "Je croise donc deux regards : celui du terrain, qui connaît la pression des décisions et les tensions au sommet, et celui de la systémie, qui voit comment chacun, avec de bonnes raisons, entretient ce qui bloque. C'est ce qui me permet de voir ce que vous ne pouvez pas repérer de l'intérieur.",
-    "Ce regard extérieur, j'en ai besoin moi aussi. Je fais ce métier sous supervision et je poursuis mon propre travail, pour que mes angles morts ne deviennent jamais les vôtres.",
-    "J'accompagne des fondateurs et des dirigeants, en individuel, avec leur associé ou en équipe. La relation entre associés est devenue le cœur de mon travail.",
+    "Aujourd'hui, je travaille avec l'approche systémique et stratégique, issue de l'école de Palo Alto. Elle regarde la personne dans son environnement plutôt que seule, et cherche ce qui entretient un problème plutôt que d'où il vient. D'où sa rapidité. Je continue de m'y former.",
+    "Je croise donc deux regards : celui de quelqu'un qui a vécu de l'intérieur la croissance d'une start-up, et celui de la systémie, qui voit comment chacun, avec de bonnes raisons, entretient ce qui bloque. C'est ce qui me permet de voir ce que vous ne pouvez pas repérer de l'intérieur.",
+    "J'accompagne des fondateurs et des dirigeants, en individuel, avec leur associé ou en équipe. Au fil des accompagnements, la relation entre associés est devenue le cœur de mon travail.",
     "Un accompagnement avec moi a toujours une fin. Ce que j'aime dans ce métier, c'est de passer d'un avant à un après. Je ne veux pas être une béquille : le jour où vous n'avez plus besoin de moi, j'ai réussi.",
   ],
+  pairs: {
+    avant: "Je ne travaille pas seule. Je fais ce métier sous supervision. Je fais aussi partie de deux collectifs de coachs, ",
+    collectifs: [
+      { name: "Squadra", url: "https://squadra.team/collective/loraine-habib" },
+      { name: "Side Coach", url: "https://six-dish-b48.notion.site/Loraine-HABIB-219b50b008cf8000aceeff0398bd24a2" },
+    ],
+    apres: ", où j'échange avec mes pairs. Et j'anime les séminaires à deux. Ce regard extérieur, j'en ai besoin moi aussi, pour que mes angles morts ne deviennent jamais les vôtres.",
+  },
   formations: [
     { year: "2026", school: "FSL", title: "Certificat « L'approche systémique et stratégique : plongée dans le paradigme »" },
     { year: "2024", school: "HEC Paris", title: "Certificat de Coaching Professionnel Avancé" },
