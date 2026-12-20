@@ -27,7 +27,7 @@ export const approcheSeo: SeoRoute = {
   path: "/approche/",
   title: "Mon approche · Loraine Habib",
   description:
-    "Un problème se joue entre vous et les autres, ou entre vous et vous-même. Comment je travaille\u00a0: explorer, faire bouger, consolider.",
+    "Une situation qui bloque se joue entre vous et les autres, ou entre vous et vous-même. Comment je travaille\u00a0: explorer, faire bouger, consolider.",
   changefreq: "weekly",
   priority: "0.9",
 };
