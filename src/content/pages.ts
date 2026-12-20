@@ -331,7 +331,7 @@ export const aPropos = {
       { name: "Squadra", url: "https://squadra.team/collective/loraine-habib" },
       { name: "Side Coach", url: "https://six-dish-b48.notion.site/Loraine-HABIB-219b50b008cf8000aceeff0398bd24a2" },
     ],
-    apres: ", où j'échange avec mes pairs. Et j'anime les séminaires avec une autre coach systémicienne. Ce regard extérieur, j'en ai besoin moi aussi, pour que mes angles morts ne deviennent jamais les vôtres.",
+    apres: ", où j'échange avec mes pairs. Et j'anime les séminaires avec une autre coach systémicienne. J'ai besoin moi aussi d'un regard extérieur, pour que mes angles morts ne deviennent jamais les vôtres.",
   },
   formations: [
     { year: "2026", school: "FSL", title: "Certificat « L'approche systémique et stratégique : plongée dans le paradigme »" },
