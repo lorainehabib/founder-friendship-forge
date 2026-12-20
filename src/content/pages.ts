@@ -95,7 +95,7 @@ export const approche = {
       label: "Consolider",
       when: "Dernières séances",
       text: [
-        "Les séances s'espacent, pour que le changement tienne sans moi. La dernière revient sur le chemin parcouru : ce qui a changé par rapport à l'objectif de départ, et comment vous vous y êtes pris, pour pouvoir le refaire ailleurs.",
+        "Les séances s'espacent, pour que le changement tienne sans moi. La dernière revient sur le chemin parcouru : ce qui a changé par rapport à l'objectif de départ, et comment vous vous y êtes pris, pour savoir comment vous y prendre quand une autre difficulté se présentera.",
       ],
     },
   ] as Step[],
@@ -186,7 +186,7 @@ export const individuel = {
       label: "Consolider",
       when: "Dernières séances",
       text: [
-        "Les séances s'espacent, pour que le changement tienne sans moi. La dernière revient sur ce qui a changé et sur la façon dont vous vous y êtes pris, pour pouvoir le refaire ailleurs.",
+        "Les séances s'espacent, pour que le changement tienne sans moi. La dernière revient sur ce qui a changé et sur la façon dont vous vous y êtes pris, pour savoir comment vous y prendre quand une autre difficulté se présentera.",
       ],
     },
   ] as Step[],
@@ -238,7 +238,7 @@ export const associes = {
       label: "Consolider",
       when: "Dernières séances",
       text: [
-        "Les séances s'espacent, pour que le changement tienne sans moi. La dernière revient sur ce qui a changé et sur la façon dont vous vous y êtes pris, pour pouvoir le refaire quand une autre difficulté se présentera.",
+        "Les séances s'espacent, pour que le changement tienne sans moi. La dernière revient sur ce qui a changé et sur la façon dont vous vous y êtes pris, pour savoir comment vous y prendre quand une autre difficulté se présentera.",
       ],
     },
   ] as Step[],
