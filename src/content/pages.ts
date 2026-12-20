@@ -52,7 +52,7 @@ export const formats = [
 ];
 
 export const difference = [
-  "La plupart des accompagnements travaillent sur la personne : ses réflexes, son mental, ses points faibles. Puis vous retournez dans la même équipe, face au même associé, et les vieilles habitudes reviennent.",
+  "La plupart des accompagnements travaillent sur la personne : ses réflexes, son mental, ses points faibles. Puis vous retournez face aux mêmes interlocuteurs, dans la même équipe, et la dynamique initiale revient.",
   "Je travaille sur la personne dans son environnement : ce qu'elle fait, ce que font les autres, et la façon dont tout cela s'entretient. Y compris entre vous et vous-même, quand ce que vous vous dites entretient ce que vous voulez changer.",
   "C'est ce qui rend le changement rapide et durable. Rapide, parce qu'on agit directement là où le problème se joue. Durable, parce que quand votre façon de réagir change, ce qui se passe autour change aussi, et plus rien ne ramène l'ancien problème.",
 ];
