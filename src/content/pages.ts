@@ -71,17 +71,17 @@ export const cta = {
 
 export const approche = {
   title: "Vous avez un problème, et vous ne savez pas par quel bout le prendre.",
-  essaye: "Vous avez sans doute déjà essayé des choses : en parler, prendre sur vous, faire différemment. Et quand ça ne marche pas, on fait ce que tout le monde fait : on insiste. On en reparle, on prend encore plus sur soi, on persiste dans nos efforts. Plus de la même chose.",
+  essaye: "Vous avez sans doute déjà essayé des choses : en parler, prendre sur vous, changer de ton, de moment, de méthode. Vous avez l'impression de faire autrement, et pourtant le résultat est le même. Chaque tentative est une variante de la précédente. Plus de la même chose.",
   bouger:
-    "Ce qui fait bouger une situation, ce n'est pas d'insister, ni d'appliquer un bon conseil. C'est de faire autrement, et d'arrêter ce qui l'entretient. Quand on y parvient, tout le reste change.",
+    "Ce qui fait bouger une situation, ce n'est pas un bon conseil de plus. C'est de casser le cercle vicieux qui l'entretient. Quand on y parvient, tout le reste change.",
   systeme:
-    "Un problème se joue dans un système : entre vous et les autres (un associé, un pair, un manager, un N-1, un codir, une équipe), ou entre vous et vous-même. C'est ce système qu'on regarde de près : ce que vous faites face à la situation et, quand d'autres personnes sont concernées, ce qu'elles font aussi. Ce que chacun fait répond à ce que font les autres, et le relance en retour. C'est cette boucle qui entretient le problème, et c'est sur elle qu'on travaille. Quand votre façon de réagir change, la boucle ne peut plus tourner de la même façon, et les autres réagissent autrement à leur tour. C'est pour ça que le changement va vite, et qu'il tient.",
+    "Un problème se joue dans un système : entre vous et les autres (un associé, un pair, un manager, un N-1, un codir, une équipe), ou entre vous et vous-même. C'est ce système qu'on regarde de près : ce que vous faites face à la situation et, quand d'autres personnes sont concernées, ce qu'elles font aussi. Ce que chacun fait répond à ce que font les autres, et le relance en retour. C'est ce cercle vicieux qui entretient le problème, et c'est sur lui qu'on travaille. Quand votre façon de réagir change, le cercle ne peut plus tourner de la même façon, et les autres réagissent autrement à leur tour. C'est pour ça que le changement va vite, et qu'il tient.",
   steps: [
     {
       label: "Explorer",
       when: "Premières séances",
       text: [
-        "Au départ, on sait rarement de quoi on a vraiment besoin, et c'est normal. On commence donc par explorer la situation, jusqu'à identifier cette boucle. Cette exploration aboutit à l'objectif de l'accompagnement. C'est l'étape la plus importante : sans objectif précis, on ne peut ni travailler au bon endroit, ni savoir à la fin si on y est arrivé.",
+        "Au départ, on sait rarement de quoi on a vraiment besoin, et c'est normal. On commence donc par explorer la situation, jusqu'à identifier ce cercle vicieux. Cette exploration aboutit à l'objectif de l'accompagnement. C'est l'étape la plus importante : sans objectif précis, on ne peut ni travailler au bon endroit, ni savoir à la fin si on y est arrivé.",
       ],
     },
     {
