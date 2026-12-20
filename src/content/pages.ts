@@ -154,7 +154,7 @@ export const offres = {
   faq: [
     {
       q: "Pourquoi ce prix ?",
-      a: "La bonne question est peut-être ailleurs : combien vous coûte ce problème, et combien vaudrait sa résolution ? Une décision qui ne se prend pas, un associé qui finit par partir, une équipe qui s'use : une situation qui dure coûte bien plus cher qu'un accompagnement. La plupart du temps, c'est l'entreprise qui le prend en charge. Si vous le financez vous-même, parlons-en lors du premier échange.",
+      a: "La question pourrait être : combien vous coûte ce problème, et combien vaudrait sa résolution ? Une décision qui ne se prend pas, un associé qui finit par partir, une équipe qui s'use : une situation qui dure coûte bien plus cher qu'un accompagnement. La plupart du temps, c'est l'entreprise qui le prend en charge. Si vous le financez vous-même, parlons-en lors du premier échange.",
     },
   ] as Qa[],
 };
