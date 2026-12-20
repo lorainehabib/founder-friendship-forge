@@ -269,7 +269,7 @@ export const seminaire = {
   ],
   pourquoi: [
     "À plusieurs, ce qui se joue entre vous apparaît lorsque tout le monde est dans la même pièce, assez longtemps pour que ça se rejoue devant nous.",
-    "Deux jours d'affilée, loin de l'opérationnel, donnent le temps d'aller jusqu'au bout : comprendre ce qui coince, essayer autre chose, et décider ensemble de ce qui change.",
+    "Deux jours d'affilée, loin de l'opérationnel, donnent le temps d'aller jusqu'au bout : voir ce que chacun fait et comment ça entretient la situation, puis expérimenter sur place d'autres façons de réagir.",
   ],
   travailIntro: "On part toujours de votre situation. Mais certains sujets reviennent souvent d'un séminaire à l'autre :",
   travail: [
