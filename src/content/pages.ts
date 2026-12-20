@@ -9,7 +9,7 @@ export const situations = [
   "On vous fait régulièrement le même feedback, ou vous vous le faites vous-même, et vous avez beau essayer, rien ne change.",
   "Une situation vous pèse depuis des mois, et vous ne savez plus très bien où vous en êtes.",
   "Avec votre associé, le même désaccord revient sans cesse.",
-  "Au codir, ça tourne en rond : ce sont toujours les mêmes qui parlent, et les décisions ne se prennent pas.",
+  "Au codir, ça tourne en rond : ce sont toujours les mêmes qui prennent la parole, et les décisions ne se prennent pas.",
 ];
 
 export const testimonials: Record<"marie" | "matieu" | "fintech", Testimony> = {
