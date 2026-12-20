@@ -29,6 +29,25 @@ const APropos = () => (
           <Prose paragraphs={aPropos.intro} />
           <H2>{fr(aPropos.echelleTitre)}</H2>
           <Prose paragraphs={aPropos.echelle} />
+          <div className="-mt-5 space-y-5 text-[17px] leading-relaxed text-foreground md:text-lg">
+            <p>
+              {fr(aPropos.pairs.avant)}
+              {aPropos.pairs.collectifs.map((c, i) => (
+                <span key={c.name}>
+                  {i > 0 && " et "}
+                  <a
+                    href={c.url}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="underline underline-offset-4 decoration-1 hover:text-accent"
+                  >
+                    {c.name}
+                  </a>
+                </span>
+              ))}
+              {fr(aPropos.pairs.apres)}
+            </p>
+          </div>
           <TextLink to="/offres/">Voir les offres</TextLink>
         </div>
       </Container>

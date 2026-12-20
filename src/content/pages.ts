@@ -33,7 +33,7 @@ export const testimonials: Record<"marie" | "matieu" | "fintech", Testimony> = {
 export const formats = [
   {
     label: "Seul",
-    text: "Vous venez seul, même si d'autres personnes sont concernées.",
+    text: "Vous venez seul, même si d'autres personnes sont concernées par la situation qui vous amène.",
     link: "Accompagnement individuel",
     to: "/offres/individuel/",
   },
@@ -58,7 +58,7 @@ export const difference = [
 ];
 
 export const quiJeSuis =
-  "Ancienne Chief of Staff du CEO de BlaBlaCar et membre de son COMEX, j'ai passé dix ans dans les équipes dirigeantes de start-ups. En parallèle, je me suis formée à la thérapie et j'ai reçu des patients pendant deux ans. En séance comme au COMEX, je voyais les mêmes blocages entre les personnes, avec les mêmes effets : on n'arrive plus à décider, à avancer, à se faire confiance. Entre associés, ces blocages pèsent plus lourd qu'ailleurs, parce que toute l'entreprise en dépend. C'est devenu le cœur de mon travail.";
+  "Ancienne Chief of Staff du CEO de BlaBlaCar et membre de son COMEX, j'ai passé dix ans dans les équipes dirigeantes de start-ups. En parallèle, je me suis formée à la thérapie, et je reçois encore des patients aujourd'hui. En séance comme au COMEX, je voyais les mêmes blocages entre les personnes, avec les mêmes effets : on n'arrive plus à décider, à avancer, à se faire confiance. Entre associés, ces blocages pèsent plus lourd qu'ailleurs, parce que toute l'entreprise en dépend. C'est devenu le cœur de mon travail.";
 
 export const cta = {
   format: "Quarante minutes, gratuites et confidentielles, pour voir où vous en êtes et quel format vous correspond.",
@@ -95,7 +95,7 @@ export const approche = {
       label: "Consolider",
       when: "Dernières séances",
       text: [
-        "Les séances s'espacent, pour que le changement tienne sans moi. La dernière revient sur le chemin parcouru : ce qui a changé par rapport à l'objectif de départ, et comment vous vous y êtes pris, pour pouvoir le refaire ailleurs.",
+        "Les séances s'espacent, pour que le changement tienne sans moi. La dernière revient sur le chemin parcouru : ce qui a changé par rapport à l'objectif de départ, et comment vous vous y êtes pris, pour savoir comment vous y prendre quand une autre difficulté se présentera.",
       ],
     },
   ] as Step[],
@@ -123,12 +123,12 @@ export const approche = {
 
 export const offres = {
   intro:
-    "Que vous veniez seul, avec votre associé ou à plusieurs, on part du même point : le problème qui vous amène. La méthode ne change pas : explorer, faire bouger, consolider. Il n'y a que le format qui change.",
+    "Une seule méthode déclinée en trois formats selon qui est autour de la table : vous seul, vous et votre associé, ou votre équipe. Dans tous les cas, on part du même point : la situation qui vous amène.",
   items: [
     {
       label: "Seul",
       name: "Accompagnement individuel",
-      who: "Vous venez seul, même si d'autres personnes sont concernées.",
+      who: "Vous venez seul, même si d'autres personnes sont concernées par la situation qui vous amène.",
       format: "Huit séances d'1h30, sur quatre à six mois. Au bureau, à Paris 2e, ou en visio.",
       price: "4 500 € HT",
       to: "/offres/individuel/",
@@ -146,17 +146,23 @@ export const offres = {
       name: "Séminaire d'associés",
       who: "Vous venez à plusieurs, entre associés ou en équipe de direction.",
       format:
-        "Deux jours en présentiel, préparés en amont, pour explorer et faire bouger. Un mois plus tard, une séance de deux heures pour consolider.",
+        "Deux jours en présentiel pour explorer et faire bouger. Un mois plus tard, une séance de deux heures pour consolider.",
       price: "À partir de 12 000 € HT",
       to: "/offres/seminaire/",
     },
   ],
+  faq: [
+    {
+      q: "Pourquoi ce prix ?",
+      a: "La question pourrait être : combien vous coûte ce problème, et combien vaudrait sa résolution ? Une décision qui ne se prend pas, un associé qui finit par partir, une équipe qui s'use : une situation qui dure coûte bien plus cher qu'un accompagnement. La plupart du temps, c'est l'entreprise qui le prend en charge. Si vous le financez vous-même, parlons-en lors du premier échange.",
+    },
+  ] as Qa[],
 };
 
 /* ---------- Accompagnement individuel ---------- */
 
 export const individuel = {
-  lede: "Vous venez seul, pour un problème qui vous pèse.",
+  lede: "Vous venez seul, pour une situation qui vous pèse.",
   situations: [
     "Votre rôle a changé d'échelle, la pression monte, et vous sentez qu'il y a une marche à passer.",
     "Avec votre associé, votre manager ou un pair, la relation est devenue tendue.",
@@ -164,7 +170,7 @@ export const individuel = {
     "Vous vous demandez depuis des mois si vous devez rester ou partir.",
   ],
   pasSeul:
-    "Vous venez seul, mais d'autres personnes sont souvent concernées. On regarde aussi ce qu'elles font, et la façon dont vos réactions et les leurs se répondent. Ce qui change, c'est votre façon d'y répondre, et avec elle toute la relation.",
+    "Vous vous faites accompagner individuellement, mais quand d'autres personnes sont concernées par la situation qui vous amène, on regarde aussi ce qu'elles font, et la façon dont vos réactions et les leurs se répondent. Lorsque vous changez, c'est toute la dynamique qui change.",
   steps: [
     {
       label: "Explorer",
@@ -180,7 +186,7 @@ export const individuel = {
       label: "Consolider",
       when: "Dernières séances",
       text: [
-        "Les séances s'espacent, pour que le changement tienne sans moi. La dernière revient sur ce qui a changé et sur la façon dont vous vous y êtes pris, pour pouvoir le refaire ailleurs.",
+        "Les séances s'espacent, pour que le changement tienne sans moi. La dernière revient sur ce qui a changé et sur la façon dont vous vous y êtes pris, pour savoir comment vous y prendre quand une autre difficulté se présentera.",
       ],
     },
   ] as Step[],
@@ -189,15 +195,15 @@ export const individuel = {
   faq: [
     {
       q: "Est-ce que mon entreprise peut financer l'accompagnement ?",
-      a: "Oui, c'est fréquent. Elle sait que l'accompagnement a lieu, pas ce qui s'y dit. Quand l'accompagnement est demandé par votre manager ou par les RH, on ajoute deux entretiens à trois : un au début pour s'accorder sur l'objectif, un à la fin pour faire le point.",
+      a: "Oui, c'est fréquent. Elle sait que l'accompagnement a lieu, pas ce qui s'y dit. Quand l'accompagnement est demandé par votre manager ou par les RH, on ajoute des entretiens tripartites en début et en fin de coaching.",
     },
     {
       q: "Ça marche aussi à distance ?",
-      a: "Oui, en visio, à quelques conditions : un lieu où vous pouvez parler porte fermée, votre propre image masquée, et dix minutes libres avant et après la séance.",
+      a: "Oui, mon cadre s'adapte au distanciel, avec quelques règles pour que la séance se déroule bien.",
     },
     {
       q: "Les autres personnes concernées doivent-elles venir ?",
-      a: "Non. On travaille avec ce que vous faites, et la relation change parce que votre façon de réagir change.",
+      a: "Non. L'accompagnement individuel se fait seul, du début à la fin. On travaille avec ce que vous faites, et la relation change parce que votre façon de réagir change. Si vous voulez travailler avec votre associé, c'est un autre format : l'accompagnement d'associés, où vous êtes tous les deux à chaque séance.",
     },
   ] as Qa[],
 };
@@ -232,7 +238,7 @@ export const associes = {
       label: "Consolider",
       when: "Dernières séances",
       text: [
-        "Les séances s'espacent, pour que le changement tienne sans moi. La dernière revient sur ce qui a changé et sur la façon dont vous vous y êtes pris, pour pouvoir le refaire quand une autre difficulté se présentera.",
+        "Les séances s'espacent, pour que le changement tienne sans moi. La dernière revient sur ce qui a changé et sur la façon dont vous vous y êtes pris, pour savoir comment vous y prendre quand une autre difficulté se présentera.",
       ],
     },
   ] as Step[],
@@ -245,7 +251,7 @@ export const associes = {
     },
     {
       q: "Ça marche aussi à distance ?",
-      a: "Oui, en visio, aux mêmes conditions qu'en individuel : un lieu où chacun peut parler porte fermée, et dix minutes libres avant et après la séance.",
+      a: "Oui, mon cadre s'adapte au distanciel, avec quelques règles pour que la séance se déroule bien.",
     },
   ] as Qa[],
 };
@@ -255,17 +261,17 @@ export const associes = {
 export const seminaire = {
   lede: "Vous venez à plusieurs, entre associés ou en équipe de direction.",
   situations: [
-    "Votre entreprise a beaucoup grandi, et la façon dont vous fonctionniez au début ne marche plus.",
+    "Votre entreprise a beaucoup grandi, et la façon dont vous fonctionniez ensemble avant ne marche plus aujourd'hui.",
     "Vous n'arrivez plus à décider ensemble : soit tout le monde doit être d'accord et rien n'avance, soit certains décident sans les autres.",
     "Des tensions s'installent entre vous : sur les rôles, sur ce que chacun apporte, sur ce que chacun attend des autres.",
     "Vous n'avez plus les mêmes ambitions pour la suite.",
     "Une levée, l'arrivée ou le départ d'un associé change l'équilibre entre vous.",
   ],
   pourquoi: [
-    "À plusieurs, ce qui se joue entre vous n'apparaît que si tout le monde est dans la même pièce, assez longtemps pour que ça se rejoue devant nous. En séances de deux heures, on n'en voit qu'un morceau, et il faut reprendre le fil à chaque fois.",
-    "Deux jours d'affilée, loin de l'opérationnel, donnent le temps d'aller jusqu'au bout : comprendre ce qui coince, essayer autre chose, et décider ensemble de ce qui change.",
+    "À plusieurs, ce qui se joue entre vous apparaît lorsque tout le monde est dans la même pièce, assez longtemps pour que ça se rejoue devant nous.",
+    "Deux jours d'affilée, loin de l'opérationnel, donnent le temps d'aller jusqu'au bout : voir ce que chacun fait et comment ça entretient la situation, puis expérimenter sur place d'autres façons de réagir.",
   ],
-  travailIntro: "On part toujours de votre situation. Mais certains sujets reviennent souvent d'un séminaire à l'autre :",
+  travailIntro: "Chaque séminaire est construit à partir de votre situation, pas d'un programme tout fait. Certains sujets reviennent néanmoins souvent d'un séminaire à l'autre :",
   travail: [
     "ce que vous voulez construire ensemble, et ce que chacun cherche pour lui",
     "qui décide, et comment trancher un désaccord",
@@ -274,13 +280,13 @@ export const seminaire = {
     "ce que vous gardez de vos débuts, et ce que vous laissez derrière vous",
   ],
   coachs:
-    "Dès que vous êtes trois, nous animons à deux : pendant que l'une mène le travail, l'autre observe la dynamique entre vous. Ni l'une ni l'autre ne cherche qui a raison : nous regardons ce qui marche entre vous, et ce qui ne marche pas.",
+    "À partir de trois personnes à accompagner, nous animons à deux : pendant que l'une mène le travail, l'autre observe la dynamique entre vous. Tout au long des deux jours, nous croisons nos observations et ajustons le séminaire au fur et à mesure. Deux regards voient plus qu'un seul, et le travail avance plus vite.",
   steps: [
     {
       label: "Préparer",
       when: "Avant le séminaire",
       text: [
-        "On fixe avec vous ce que vous voulez en tirer. Quand il y a un dirigeant, on prépare aussi avec lui le rôle qu'il va jouer.",
+        "On définit avec vous un objectif précis : ce qui sera différent après le séminaire. Quand il y a un dirigeant, on prépare aussi avec lui le rôle qu'il va jouer.",
       ],
     },
     {
@@ -307,19 +313,26 @@ export const seminaire = {
 
 export const aPropos = {
   intro: [
-    "Pendant deux ans, j'ai mené deux vies de front. Quatre jours par semaine, j'étais Chief of Staff du CEO de BlaBlaCar et membre de son COMEX : j'ai vu l'entreprise passer de 50 à 700 personnes, et mon travail consistait à faire du comité exécutif un vrai lieu de décision.",
-    "Le cinquième jour, je recevais des patients en cabinet. Je m'étais formée à la thérapie en parallèle de mon poste.",
+    "J'ai passé huit ans chez BlaBlaCar. J'y ai ouvert des pays, mené des réorganisations, participé aux levées de fonds, et j'ai été Chief of Staff du CEO et membre du COMEX. J'ai vu l'entreprise passer de 50 à 700 personnes.",
+    "Pendant deux ans, j'ai mené deux vies de front : quatre jours par semaine au COMEX, le cinquième en cabinet, où je recevais des patients. Je m'étais formée à la thérapie en parallèle de mon poste, et j'en reçois encore aujourd'hui.",
     "En séance, un thème revenait plus que les autres : les difficultés dans les relations. J'ai appris à les dénouer, en travaillant sur la façon dont les gens interagissent. Ces mêmes difficultés, je les retrouvais au comité exécutif, avec les mêmes conséquences sur la capacité à décider, à avancer, à se faire confiance.",
   ],
   echelleTitre: "La différence tenait à l'échelle",
   echelle: [
     "En cabinet, ce travail changeait une personne. Entre dirigeants, il pouvait changer la trajectoire d'une entreprise. J'ai décidé d'en faire mon métier.",
-    "Aujourd'hui, je travaille avec l'approche systémique et stratégique, issue de l'école de Palo Alto. Elle regarde la personne dans son environnement plutôt que seule, et cherche ce qui entretient un problème plutôt que d'où il vient. D'où sa rapidité.",
-    "Je croise donc deux regards : celui du terrain, qui connaît la pression des décisions et les tensions au sommet, et celui de la systémie, qui voit comment chacun, avec de bonnes raisons, entretient ce qui bloque. C'est ce qui me permet de voir ce que vous ne pouvez pas repérer de l'intérieur.",
-    "Ce regard extérieur, j'en ai besoin moi aussi. Je fais ce métier sous supervision et je poursuis mon propre travail, pour que mes angles morts ne deviennent jamais les vôtres.",
-    "J'accompagne des fondateurs et des dirigeants, en individuel, avec leur associé ou en équipe. La relation entre associés est devenue le cœur de mon travail.",
+    "Aujourd'hui, je travaille avec l'approche systémique et stratégique, issue de l'école de Palo Alto. Elle regarde la personne dans son environnement plutôt que seule, et cherche ce qui entretient un problème plutôt que d'où il vient. D'où sa rapidité. Je continue de m'y former.",
+    "Je croise donc deux regards : celui de quelqu'un qui a vécu de l'intérieur la croissance d'une start-up, et celui de la systémie, qui voit comment chacun, avec de bonnes raisons, entretient ce qui bloque.",
+    "J'accompagne des fondateurs et des dirigeants, en individuel, avec leur associé ou en équipe. Au fil des accompagnements, la relation entre associés est devenue le cœur de mon travail.",
     "Un accompagnement avec moi a toujours une fin. Ce que j'aime dans ce métier, c'est de passer d'un avant à un après. Je ne veux pas être une béquille : le jour où vous n'avez plus besoin de moi, j'ai réussi.",
   ],
+  pairs: {
+    avant: "Je ne travaille pas seule. Je fais ce métier sous supervision. Je fais aussi partie de deux collectifs de coachs, ",
+    collectifs: [
+      { name: "Squadra", url: "https://squadra.team/collective/loraine-habib" },
+      { name: "Side Coach", url: "https://six-dish-b48.notion.site/Loraine-HABIB-219b50b008cf8000aceeff0398bd24a2" },
+    ],
+    apres: ", où j'échange avec mes pairs. Et j'anime les séminaires avec une autre coach systémicienne. J'ai besoin moi aussi d'un regard extérieur, pour que mes angles morts ne deviennent jamais les vôtres.",
+  },
   formations: [
     { year: "2026", school: "FSL", title: "Certificat « L'approche systémique et stratégique : plongée dans le paradigme »" },
     { year: "2024", school: "HEC Paris", title: "Certificat de Coaching Professionnel Avancé" },
