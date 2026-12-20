@@ -34,7 +34,7 @@ const Offres = () => (
       </Band>
     ))}
 
-    <section>
+    <section className="border-t border-border">
       <Container className="py-14 md:py-20">
         <H2>Questions fréquentes</H2>
         <div className="mt-10">
