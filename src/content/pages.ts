@@ -33,7 +33,7 @@ export const testimonials: Record<"marie" | "matieu" | "fintech", Testimony> = {
 export const formats = [
   {
     label: "Seul",
-    text: "Vous venez seul, même si d'autres personnes sont concernées.",
+    text: "Vous venez seul, même si d'autres personnes sont concernées par la situation qui vous amène.",
     link: "Accompagnement individuel",
     to: "/offres/individuel/",
   },
@@ -128,7 +128,7 @@ export const offres = {
     {
       label: "Seul",
       name: "Accompagnement individuel",
-      who: "Vous venez seul, même si d'autres personnes sont concernées.",
+      who: "Vous venez seul, même si d'autres personnes sont concernées par la situation qui vous amène.",
       format: "Huit séances d'1h30, sur quatre à six mois. Au bureau, à Paris 2e, ou en visio.",
       price: "4 500 € HT",
       to: "/offres/individuel/",
@@ -146,7 +146,7 @@ export const offres = {
       name: "Séminaire d'associés",
       who: "Vous venez à plusieurs, entre associés ou en équipe de direction.",
       format:
-        "Deux jours en présentiel, préparés en amont, pour explorer et faire bouger. Un mois plus tard, une séance de deux heures pour consolider.",
+        "Deux jours en présentiel pour explorer et faire bouger. Un mois plus tard, une séance de deux heures pour consolider.",
       price: "À partir de 12 000 € HT",
       to: "/offres/seminaire/",
     },
