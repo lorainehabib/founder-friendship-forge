@@ -71,7 +71,7 @@ export const cta = {
 
 export const approche = {
   title: "Vous avez un problème, et vous ne savez pas par quel bout le prendre.",
-  essaye: "Vous avez sans doute déjà essayé des choses : en parler, prendre sur vous, trancher, laisser passer. Et quand ça ne marche pas, on fait ce que tout le monde fait : on insiste. On en reparle, on prend encore sur soi, on tranche plus fort. Plus de la même chose.",
+  essaye: "Vous avez sans doute déjà essayé des choses : en parler, prendre sur vous, faire différemment. Et quand ça ne marche pas, on fait ce que tout le monde fait : on insiste. On en reparle, on prend encore plus sur soi, on persiste dans nos efforts. Plus de la même chose.",
   bouger:
     "Ce qui fait bouger une situation, ce n'est pas d'insister, ni d'appliquer un bon conseil. C'est de faire autrement, et d'arrêter ce qui l'entretient. Quand on y parvient, tout le reste change.",
   systeme:
