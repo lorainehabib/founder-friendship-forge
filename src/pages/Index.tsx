@@ -49,7 +49,7 @@ const Index = () => (
     </section>
 
     <Band>
-      <H2>Quand on vient me voir</H2>
+      <H2>Ce qui vous amène</H2>
       <div className="mt-8">
         <Situations items={situations} />
       </div>

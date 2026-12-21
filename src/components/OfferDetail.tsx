@@ -53,7 +53,7 @@ const OfferDetail = ({
     </section>
 
     <Band>
-      <H2>Quand on vient</H2>
+      <H2>Ce qui vous amène</H2>
       <div className="mt-8">
         <Situations items={situations} columns={2} />
       </div>
