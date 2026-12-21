@@ -117,7 +117,7 @@ const buildBaseSchemas = (canonicalUrl: string) => {
 const Seo = ({ title, description, path, ogImage, structuredData }: SeoProps) => {
   useEffect(() => {
     const canonicalUrl = new URL(path, `${SITE_URL}/`).toString();
-    const image = ogImage ? new URL(ogImage, `${SITE_URL}/`).toString() : `${SITE_URL}/social.png`;
+    const image = ogImage ? new URL(ogImage, `${SITE_URL}/`).toString() : `${SITE_URL}/partage.png`;
 
     document.title = title;
     upsertCanonical(canonicalUrl);
@@ -129,8 +129,8 @@ const Seo = ({ title, description, path, ogImage, structuredData }: SeoProps) =>
     upsertMeta("meta[property=\"og:locale\"]", "property", "og:locale", "fr_FR");
     upsertMeta("meta[property=\"og:image\"]", "property", "og:image", image);
     upsertMeta("meta[property=\"og:image:secure_url\"]", "property", "og:image:secure_url", image);
-    upsertMeta("meta[property=\"og:image:width\"]", "property", "og:image:width", ogImage ? "1200" : "1024");
-    upsertMeta("meta[property=\"og:image:height\"]", "property", "og:image:height", ogImage ? "630" : "535");
+    upsertMeta("meta[property=\"og:image:width\"]", "property", "og:image:width", "1200");
+    upsertMeta("meta[property=\"og:image:height\"]", "property", "og:image:height", "630");
     upsertMeta("meta[name=\"twitter:card\"]", "name", "twitter:card", "summary_large_image");
     upsertMeta("meta[name=\"twitter:image\"]", "name", "twitter:image", image);
   }, [description, ogImage, path, title]);
