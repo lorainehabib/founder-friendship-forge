@@ -259,7 +259,7 @@ export const associes = {
 /* ---------- Séminaire d'associés ---------- */
 
 export const seminaire = {
-  lede: "Vous venez à plusieurs, entre associés ou en équipe de direction.",
+  lede: "Deux jours pour travailler ce qui se joue entre vous.",
   situations: [
     "Votre entreprise a beaucoup grandi, et la façon dont vous fonctionniez ensemble avant ne marche plus aujourd'hui.",
     "Vous n'arrivez plus à décider ensemble : soit tout le monde doit être d'accord et rien n'avance, soit certains décident sans les autres.",
