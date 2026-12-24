@@ -60,7 +60,7 @@ export const associesSeo: SeoRoute = {
 
 export const seminaireSeo: SeoRoute = {
   path: "/offres/seminaire/",
-  title: "Séminaire d'associés · Loraine Habib",
+  title: "Séminaire pour associés et équipes de direction · Loraine Habib",
   description:
     "Deux jours en présentiel pour les associés et équipes de direction, puis une séance pour consolider. À partir de 12\u00a0000\u00a0€ HT.",
   changefreq: "monthly",

@@ -46,7 +46,7 @@ export const formats = [
   {
     label: "À trois ou plus",
     text: "Entre associés ou en équipe de direction.",
-    link: "Séminaire d'associés",
+    link: "Séminaire pour associés et équipes de direction",
     to: "/offres/seminaire/",
   },
 ];
@@ -143,7 +143,7 @@ export const offres = {
     },
     {
       label: "À trois ou plus",
-      name: "Séminaire d'associés",
+      name: "Séminaire pour associés et équipes de direction",
       who: "Vous venez à plusieurs, entre associés ou en équipe de direction.",
       format:
         "Deux jours en présentiel pour explorer et faire bouger. Un mois plus tard, une séance de deux heures pour consolider.",
@@ -268,6 +268,7 @@ export const seminaire = {
     "Une levée, l'arrivée ou le départ d'un associé change l'équilibre entre vous.",
   ],
   pourquoi: [
+    "Nous ne disons jamais quoi faire. Et pourtant, en sortant, les équipes font les choses autrement. Une réponse venue de l'extérieur règle un sujet, mais la dynamique qui l'avait rendu difficile reste là, et le sujet suivant demandera à nouveau une aide extérieure. C'est cette dynamique que nous travaillons. Ensuite, vous trouvez vos propres réponses, et elles tiennent.",
     "À plusieurs, ce qui se joue entre vous apparaît lorsque tout le monde est dans la même pièce, assez longtemps pour que ça se rejoue devant nous.",
     "Deux jours d'affilée, loin de l'opérationnel, donnent le temps d'aller jusqu'au bout : voir ce que chacun fait et comment ça entretient la situation, puis expérimenter sur place d'autres façons de réagir.",
   ],
@@ -286,14 +287,14 @@ export const seminaire = {
       label: "Préparer",
       when: "Avant le séminaire",
       text: [
-        "On définit avec vous un objectif précis : ce qui sera différent après le séminaire. Quand il y a un dirigeant, on prépare aussi avec lui le rôle qu'il va jouer.",
+        "Une à deux séances de préparation. On définit avec vous un objectif précis : ce qui sera différent après le séminaire. Quand il y a un dirigeant, on prépare aussi avec lui le rôle qu'il va jouer.",
       ],
     },
     {
       label: "Explorer et faire bouger",
       when: "Deux jours en présentiel",
       text: [
-        "À travers des exercices concrets, on met au jour ce qui se joue entre vous, on vous confronte quand c'est utile, et vous expérimentez d'autres façons de faire. Vous repartez avec les décisions et les règles que vous avez construites vous-mêmes.",
+        "À travers des exercices concrets, on met au jour ce qui se joue entre vous, on vous confronte quand c'est utile, et vous expérimentez d'autres façons de faire. Vous repartez avec un nouveau regard sur la dynamique entre vous, et sur le rôle que vous jouez chacun.",
       ],
     },
     {
@@ -304,7 +305,7 @@ export const seminaire = {
       ],
     },
   ] as Step[],
-  pratique: "Deux jours en présentiel, puis une séance de deux heures un mois plus tard. La préparation est comprise. Le séminaire a lieu hors de vos bureaux, dans un lieu que vous choisissez, dont la location est à votre charge.",
+  pratique: "Deux jours en présentiel, puis une séance de deux heures un mois plus tard. La préparation est comprise. Le séminaire a lieu hors de vos bureaux, dans un lieu que vous choisissez. Le lieu et les déplacements sont à votre charge. Sur demande, nous vous mettons en relation avec un dirigeant que nous avons accompagné.",
   price: "À partir de 12 000 € HT pour trois associés. Au-delà, ou pour une équipe de direction, sur devis.",
   faq: [] as Qa[],
 };

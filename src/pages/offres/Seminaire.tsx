@@ -5,7 +5,7 @@ import { seminaireSeo } from "@/seo-routes";
 
 const Seminaire = () => (
   <OfferDetail
-    name="Séminaire d'associés"
+    name="Séminaire pour associés et équipes de direction"
     lede={seminaire.lede}
     seo={seminaireSeo}
     situations={seminaire.situations}
