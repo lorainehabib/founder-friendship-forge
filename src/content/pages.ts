@@ -305,8 +305,8 @@ export const seminaire = {
       ],
     },
   ] as Step[],
-  pratique: "Deux jours en présentiel, puis une séance de deux heures un mois plus tard. La préparation est comprise. Le séminaire a lieu hors de vos bureaux, dans un lieu que vous choisissez. Le lieu et les déplacements sont à votre charge. Sur demande, nous vous mettons en relation avec un dirigeant que nous avons accompagné.",
-  price: "À partir de 12 000 € HT pour trois associés. Au-delà, ou pour une équipe de direction, sur devis.",
+  pratique: "Deux jours en présentiel, puis une séance de deux heures un mois plus tard. La préparation est comprise. Le séminaire a lieu hors de vos bureaux, dans un lieu que vous choisissez. Le lieu et les déplacements sont à votre charge.",
+  price: "À partir de 12 000 € HT.",
   faq: [] as Qa[],
 };
 
