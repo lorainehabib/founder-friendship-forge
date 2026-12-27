@@ -54,7 +54,7 @@ const updateHtml = ({ path, canonicalPath, title, description, ogImage }) => {
 
 for (const route of routes) {
   const appHtml = render(route.path);
-  if (appHtml.includes("Cette page n'existe pas.")) {
+  if (appHtml.includes('data-not-found')) {
     throw new Error(`Le prérendu de ${route.path} a produit la page 404. Ajoutez la route dans App.tsx.`);
   }
   if (!indexHtml.includes('<div id="root"></div>')) {
@@ -65,6 +65,17 @@ for (const route of routes) {
   await mkdir(routeDir, { recursive: true });
   await writeFile(resolve(routeDir, "index.html"), html, "utf8");
 }
+
+// 404.html : GitHub Pages la sert, avec un statut 404, pour toute adresse inconnue.
+const notFoundApp = render("/404");
+if (!notFoundApp.includes("data-not-found")) {
+  throw new Error("Le prérendu de 404.html n'a pas produit la page NotFound.");
+}
+const notFoundHtml = indexHtml
+  .replace(/<title>.*?<\/title>/, "<title>Page introuvable · Loraine Habib</title>")
+  .replace(/<link rel="canonical" href=".*?" \/>/, '<meta name="robots" content="noindex" />')
+  .replace('<div id="root"></div>', () => `<div id="root">${notFoundApp}</div>`);
+await writeFile(resolve(distDir, "404.html"), notFoundHtml, "utf8");
 
 const lastmod = new Date().toISOString().slice(0, 10);
 const sitemapBody = routes.filter((route) => !route.canonicalPath)
