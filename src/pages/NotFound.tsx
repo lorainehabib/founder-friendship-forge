@@ -33,7 +33,7 @@ const NotFound = () => {
         <Container className="flex flex-col gap-7 py-16 md:py-28">
           <Label>Erreur 404</Label>
           <H1>Vous avez trouvé mon angle mort.</H1>
-          <Lede>
+          <Lede className="max-w-[720px]">
             Cette page n'existe pas, ou plus. Elle est partie sans un mot, et je n'ai rien vu venir. Les autres, elles, sont toujours là :
           </Lede>
           <nav aria-label="Pages suggérées" className="flex flex-col gap-4 text-[17px] sm:flex-row sm:gap-8">

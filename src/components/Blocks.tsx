@@ -71,8 +71,8 @@ export const Prose = ({ paragraphs, className }: { paragraphs: string[]; classNa
   </div>
 );
 
-export const Lede = ({ children }: { children: string }) => (
-  <p className="max-w-[560px] text-lg leading-relaxed text-[#3A3D44] md:text-xl">{fr(children)}</p>
+export const Lede = ({ children, className }: { children: string; className?: string }) => (
+  <p className={cn("max-w-[560px] text-lg leading-relaxed text-[#3A3D44] md:text-xl", className)}>{fr(children)}</p>
 );
 
 export const TextLink = ({ to, children, className }: { to: string; children: string; className?: string }) => (
