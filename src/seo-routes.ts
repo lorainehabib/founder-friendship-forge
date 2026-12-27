@@ -144,7 +144,6 @@ export const redirects: { from: string; to: string }[] = [
   { from: "/offres/socle/", to: "/offres/associes/" },
   { from: "/offres/reset/", to: "/offres/associes/" },
   { from: "/faire-le-point/", to: "/" },
-  { from: "/le-point/", to: "/" },
   { from: "/echelle/", to: "/" },
   { from: "/qui-je-suis/", to: "/a-propos/" },
   { from: "/situations/", to: "/blog/" },

@@ -47,7 +47,6 @@ export const AppRoutes = () => (
       <Route path="/situations" element={<Navigate to="/blog/" replace />} />
       <Route path="/a-propos" element={<APropos />} />
       <Route path="/faire-le-point" element={<Navigate to="/" replace />} />
-      <Route path="/le-point" element={<Navigate to="/" replace />} />
       <Route path="/echelle" element={<Navigate to="/" replace />} />
       <Route path="/qui-je-suis" element={<Navigate to="/a-propos/" replace />} />
       <Route path="/mentions-legales" element={<MentionsLegales />} />
