@@ -34,7 +34,7 @@ const NotFound = () => {
           <Label>Erreur 404</Label>
           <H1>Vous avez trouvé mon angle mort.</H1>
           <Lede>
-            Cette page n'existe pas, ou plus. Elle est partie sans un mot, et je n'ai rien vu venir. Les autres, elles, s'entendent très bien :
+            Cette page n'existe pas, ou plus. Elle est partie sans un mot, et je n'ai rien vu venir. Les autres, elles, sont toujours là :
           </Lede>
           <nav aria-label="Pages suggérées" className="flex flex-col gap-4 text-[17px] sm:flex-row sm:gap-8">
             <TextLink to="/">Accueil</TextLink>
